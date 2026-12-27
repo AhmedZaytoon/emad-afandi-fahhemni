@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فهّمني! — ألعاب الأفندي | كافيه عماد أفندي</title>
+<meta property="og:title" content="فهّمني! — ألعاب الأفندي | كافيه عماد أفندي">
+<meta property="og:description" content="ارسم… مثّل… ووصّلها قبل ما الوقت يخلص! ٥٦ كارت + مؤقت ٤٥ ثانية ولوحة سكور للفرق">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmedzaytoon.github.io/emad-afandi-fahhemni/">
+<meta property="og:image" content="https://ahmedzaytoon.github.io/emad-afandi-fahhemni/assets/og-preview.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --black: #1A120B;
+  --espresso: #2D1B0E;
+  --gold: #C5A059;
+  --gold-bright: #D4AF37;
+  --gold-pop: #E0B84C;
+  --gold-light: #F4E8C1;
+  --cream: #F6EFE2;
+  --parchment: #FAF4E8;
+  --terracotta: #B8521E;
+  --crimson: #8B1E24;
+  --pomegranate: #B8333A;
+  --teal: #165B5B;
+  --navy: #1F3A5F;
+  --saffron: #C78214;
+  --saffron-bright: #E0A628;
+  --cardamom: #275B4B;
+  --text: #2C1810;
+  --muted: #6B5749;
+}
+
+* { box-sizing: border-box; }
+
+/* ---- Card Core (63x88mm trim, 3mm bleed -> 69x94mm full bleed box) ---- */
+.card-bleed {
+  position: relative;
+  width: 69mm;
+  height: 94mm;
+  overflow: hidden;
+  direction: rtl;
+  font-family: 'Cairo', 'Tajawal', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+}
+.card-bleed.card-cat-A,
+.card-bleed.card-cat-D,
+.card-bleed.card-cat-P,
+.card-bleed.card-cat-W,
+.card-bleed.card-cat-B { background: #FAF4E8; }
+.card-bleed.is-dark {
+  background: var(--black);
+  color: var(--gold-light);
+}
+.card-trim-clip {
+  width: 63mm;
+  height: 88mm;
+  overflow: hidden;
+  position: relative;
+  border-radius: 3mm;
+}
+.card-trim-clip .card-bleed {
+  position: absolute;
+  top: -3mm;
+  left: -3mm;
+}
+
+/* Card Back */
+.card-back {
+  background-color: var(--black);
+  background-image: url("assets/asset_01.svg");
+  background-size: 22mm 22mm;
+}
+.back-frame-outer {
+  position: absolute;
+  top: 7mm; left: 7mm; right: 7mm; bottom: 7mm;
+  border: 0.45mm solid var(--gold);
+  border-radius: 2.2mm;
+  padding: 1.1mm;
+}
+.back-frame-inner {
+  width: 100%;
+  height: 100%;
+  border: 0.25mm solid rgba(197, 160, 89, 0.55);
+  border-radius: 1.4mm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2.2mm;
+  text-align: center;
+  padding: 3.5mm 3mm 3mm;
+  overflow: visible;
+}
+.back-logo {
+  width: 34mm;
+  height: auto;
+  display: block;
+  margin-top: 0.8mm;
+}
+.back-title {
+  font-family: 'Amiri', serif;
+  font-weight: 700;
+  font-size: 22pt;
+  line-height: 1.15;
+  color: var(--gold-bright);
+  margin-top: 0.5mm;
+}
+.back-sub {
+  font-family: 'Cairo', sans-serif;
+  font-weight: 700;
+  font-size: 7.4pt;
+  letter-spacing: 0.2px;
+  color: var(--gold-light);
+  opacity: 0.92;
+}
+.back-ornament {
+  width: 24mm;
+  height: 0.35mm;
+  background: linear-gradient(90deg, transparent, var(--gold-pop), transparent);
+}
+.back-accent-bar {
+  width: 100%;
+  height: 0.7mm;
+  background: linear-gradient(90deg, #9E252D, #D4AF37, #1B6B68);
+  border-radius: 99mm;
+  flex-shrink: 0;
+}
+
+/* Category Band */
+.cat-band {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 15.5mm;
+  padding: 4mm 6.5mm 1.2mm 6.5mm;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6mm;
+  font-weight: 800;
+  font-size: 9.6pt;
+  letter-spacing: 0.1px;
+}
+.cat-band .cat-ico {
+  width: 4mm;
+  height: 4mm;
+  flex-shrink: 0;
+}
+.band-A { background: linear-gradient(135deg, #9E3F19 0%, #C96B28 100%); color: #FAF4E8; border-bottom: 0.6mm solid #D4AF37; }
+.band-D { background: linear-gradient(135deg, #165B5B 0%, #1F3A5F 100%); color: #FAF4E8; border-bottom: 0.6mm solid #D4AF37; }
+.band-P { background: linear-gradient(135deg, #8B1E24 0%, #B8333A 100%); color: #FAF4E8; border-bottom: 0.6mm solid #D4AF37; }
+.band-W { background: linear-gradient(135deg, #C78214 0%, #E0A628 100%); color: #1A120B; border-bottom: 0.6mm solid #2D1B0E; }
+.band-B { background: linear-gradient(135deg, #275B4B 0%, #3A7A65 100%); color: #FAF4E8; border-bottom: 0.6mm solid #D4AF37; }
+
+.pts-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.4mm;
+  flex-shrink: 0;
+}
+.pts-pill {
+  font-size: 7pt;
+  font-weight: 800;
+  padding: 0.45mm 2.6mm;
+  border-radius: 99mm;
+  background: #2D1B0E;
+  color: #F4E8C1;
+  border: 0.3mm solid #D4AF37;
+  line-height: 1.2;
+}
+.mode-pill {
+  font-size: 7pt;
+  font-weight: 900;
+  padding: 0.45mm 2.8mm;
+  border-radius: 99mm;
+  background: #9E252D;
+  color: #FAF4E8;
+  border: 0.3mm solid #D4AF37;
+  line-height: 1.2;
+}
+.mode-pill.is-statue {
+  background: #165B5B;
+}
+
+.card-body {
+  position: absolute;
+  top: 16.8mm;
+  left: 6.5mm;
+  right: 6.5mm;
+  bottom: 16.2mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 1.5mm;
+}
+.comic-frame {
+  width: 44mm;
+  height: 23.5mm;
+  border-radius: 2.4mm;
+  overflow: hidden;
+  border: 0.5mm solid #C5A059;
+  box-shadow: 0 0.8mm 2mm rgba(44, 24, 16, 0.12);
+  flex-shrink: 0;
+  background: #FAF4E8;
+}
+.comic-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.card-cat-A .comic-frame { border-color: #C96B28; }
+.card-cat-D .comic-frame { border-color: #1B6B68; }
+.card-cat-P .comic-frame { border-color: #B8333A; height: 21.5mm; width: 42mm; }
+.card-cat-W .comic-frame { border-color: #C78214; height: 20mm; width: 41mm; }
+.comic-frame.is-x { width: 40mm; height: 21.5mm; border-color: #D4AF37; background: #1A120B; }
+
+.q {
+  font-weight: 700;
+  line-height: 1.38;
+  color: var(--text);
+  width: 100%;
+  padding: 0.8mm 0;
+  max-height: 29mm;
+  overflow: hidden;
+  word-wrap: break-word;
+  flex-shrink: 0;
+}
+.q-lg { font-size: 11.4pt; }
+.q-md { font-size: 10.6pt; }
+.q-sm { font-size: 9.2pt; line-height: 1.32; }
+
+/* Forbidden Words Card (W01-W08) */
+.w-target {
+  width: 100%;
+  background: #2D1B0E;
+  color: #F4E8C1;
+  border: 0.45mm solid #D4AF37;
+  border-radius: 2mm;
+  padding: 1.3mm 2mm;
+  font-family: 'Amiri', serif;
+  font-size: 14.5pt;
+  font-weight: 700;
+  line-height: 1.15;
+  overflow: hidden;
+}
+.w-ban-lbl {
+  font-size: 6.4pt;
+  font-weight: 800;
+  color: #8B1E24;
+  line-height: 1.1;
+}
+.w-ban-list {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.2mm;
+}
+.w-ban {
+  background: #F6E5E6;
+  color: #7D1B20;
+  border: 0.35mm solid #B8333A;
+  border-radius: 99mm;
+  padding: 0.55mm 2.3mm;
+  font-size: 7.5pt;
+  font-weight: 800;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* Card Instruction + Footer */
+.card-bottom {
+  position: absolute;
+  left: 6.5mm;
+  right: 6.5mm;
+  bottom: 5.8mm;
+  display: flex;
+  flex-direction: column;
+  gap: 1mm;
+}
+.card-inst {
+  font-size: 6.6pt;
+  font-weight: 700;
+  color: var(--muted);
+  text-align: center;
+  line-height: 1.22;
+  border-top: 0.28mm solid rgba(197, 160, 89, 0.55);
+  padding-top: 1mm;
+}
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 7pt;
+  line-height: 1;
+}
+.brand-mark {
+  font-family: 'Amiri', serif;
+  font-weight: 700;
+  font-size: 8.2pt;
+  color: #8A611C;
+}
+.is-dark .brand-mark, .is-action .brand-mark {
+  color: #D4AF37;
+}
+.code-mark {
+  font-family: 'Cairo', sans-serif;
+  font-weight: 700;
+  font-size: 6.5pt;
+  color: var(--muted);
+  direction: ltr;
+}
+
+/* Action Cards (X01-X04) */
+.card-bleed.is-action {
+  background-color: var(--black);
+  background-image: radial-gradient(circle at 50% 42%, rgba(212, 175, 55, 0.14), transparent 65%), url("assets/asset_01.svg");
+  background-size: 100% 100%, 24mm 24mm;
+  color: var(--gold-light);
+}
+.action-frame {
+  position: absolute;
+  top: 7mm; left: 7mm; right: 7mm; bottom: 7mm;
+  border: 0.5mm solid #D4AF37;
+  border-radius: 2.4mm;
+  padding: 2.6mm 3mm 2.2mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  gap: 1mm;
+}
+.action-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.3mm;
+  background: linear-gradient(135deg, #9E3F19, #C96B28);
+  border: 0.3mm solid #D4AF37;
+  color: #FAF4E8;
+  padding: 0.6mm 2.8mm;
+  border-radius: 99mm;
+  font-size: 7.4pt;
+  font-weight: 900;
+}
+.action-badge .cat-ico { width: 3.3mm; height: 3.3mm; }
+.action-title {
+  font-family: 'Amiri', serif;
+  font-weight: 700;
+  font-size: 15pt;
+  color: #D4AF37;
+  line-height: 1.15;
+}
+.action-frame .q {
+  color: var(--cream);
+  font-size: 8.9pt;
+  font-weight: 600;
+  line-height: 1.4;
+  max-height: 23mm;
+}
+.action-bottom {
+  width: 100%;
+  border-top: 0.25mm solid rgba(197, 160, 89, 0.4);
+  padding-top: 1.5mm;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1mm;
+}
+.action-note {
+  font-size: 7.2pt;
+  font-weight: 700;
+  color: var(--gold-light);
+}
+.is-action .code-mark { color: rgba(244, 232, 193, 0.65); }
+
+/* Title Card (T00) */
+.title-card-inner {
+  position: absolute;
+  top: 6.5mm; left: 6.5mm; right: 6.5mm; bottom: 6.5mm;
+  border: 0.45mm solid var(--gold);
+  border-radius: 2.2mm;
+  padding: 3.5mm 3mm 2.2mm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  overflow: visible;
+}
+.t00-logo { width: 26mm; height: auto; display: block; margin-top: 0.6mm; }
+.t00-name {
+  font-family: 'Amiri', serif;
+  font-weight: 700;
+  font-size: 19pt;
+  color: var(--gold-bright);
+  line-height: 1.1;
+}
+.t00-sub {
+  font-size: 8pt;
+  font-weight: 700;
+  color: var(--gold-light);
+}
+.qr-tile {
+  background: var(--parchment);
+  border-radius: 2.2mm;
+  padding: 2mm;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0.35mm solid var(--gold);
+}
+.qr-tile img { display: block; width: 100%; height: 100%; }
+.t00-qr { width: 22mm; height: 22mm; }
+.t00-cta {
+  font-size: 7pt;
+  font-weight: 700;
+  color: var(--cream);
+  line-height: 1.3;
+}
+
+/* Score & Blank Card (B00) */
+.score-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2mm;
+  margin-bottom: 1.5mm;
+}
+.score-box {
+  border: 0.4mm solid #275B4B;
+  border-radius: 1.8mm;
+  padding: 1.5mm;
+  background: #F1F6F3;
+}
+.score-box b {
+  display: block;
+  font-size: 7.4pt;
+  color: #1F4A3C;
+  border-bottom: 0.3mm dashed #B89650;
+  padding-bottom: 0.8mm;
+  margin-bottom: 4.5mm;
+}
+.blank-lbl {
+  font-size: 6.8pt;
+  font-weight: 800;
+  color: #275B4B;
+  margin-top: 1mm;
+}
+.blank-lines {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 5.5mm;
+  margin-top: 1mm;
+}
+.blank-line {
+  width: 100%;
+  border-bottom: 0.4mm dotted #B89650;
+  height: 2.6mm;
+}
+
+/* ---- Rules Leaflet (126x88mm trim, 3mm bleed -> 132x94mm) ---- */
+.leaflet-bleed {
+  position: relative;
+  width: 132mm;
+  height: 94mm;
+  overflow: hidden;
+  direction: ltr;
+  background: var(--cream);
+  font-family: 'Cairo', 'Tajawal', sans-serif;
+}
+.leaflet-panel {
+  position: absolute;
+  top: 0;
+  width: 66mm;
+  height: 94mm;
+  direction: rtl;
+  overflow: hidden;
+}
+.leaflet-panel.left { left: 0; padding: 7mm 5mm 7mm 7mm; }
+.leaflet-panel.right { left: 66mm; padding: 7mm 7mm 7mm 5mm; }
+.leaflet-panel.dark {
+  background-color: var(--black);
+  background-image: url("assets/asset_01.svg");
+  background-size: 22mm 22mm;
+  color: var(--cream);
+}
+.leaflet-panel.light {
+  background: var(--cream);
+  color: var(--text);
+}
+.lf-box {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.lf-cover {
+  border: 0.45mm solid var(--gold);
+  border-radius: 2mm;
+  padding: 5.5mm 4mm 4.5mm;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  gap: 2.6mm;
+  overflow: visible;
+}
+.lf-h {
+  font-weight: 900;
+  font-size: 11pt;
+  color: var(--espresso);
+  border-bottom: 0.45mm solid var(--gold);
+  padding-bottom: 1.1mm;
+  margin-bottom: 1.4mm;
+}
+.leaflet-panel.dark .lf-h { color: var(--gold-bright); }
+.lf-list {
+  margin: 0;
+  padding: 0 3.6mm 0 0;
+  font-size: 7.1pt;
+  line-height: 1.46;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5mm;
+}
+.lf-types {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4mm;
+}
+.lf-type-row {
+  display: flex;
+  gap: 1.7mm;
+  align-items: flex-start;
+  font-size: 6.7pt;
+  line-height: 1.38;
+  font-weight: 600;
+}
+.lf-dot {
+  width: 3mm;
+  height: 3mm;
+  border-radius: 0.8mm;
+  flex-shrink: 0;
+  margin-top: 0.7mm;
+}
+.lf-tip {
+  background: rgba(197, 160, 89, 0.14);
+  border: 0.35mm solid var(--gold);
+  border-radius: 1.5mm;
+  padding: 1.7mm 2.2mm;
+  font-size: 6.9pt;
+  font-weight: 700;
+  color: var(--gold-light);
+  text-align: center;
+  line-height: 1.38;
+}
+.lf-foot {
+  font-size: 6pt;
+  color: var(--gold);
+  text-align: center;
+  font-weight: 700;
+}
+
+/* ---- Box Flat Artwork (186x164mm trim, 3mm bleed -> 192x170mm) ---- */
+.box-bleed {
+  position: relative;
+  width: 192mm;
+  height: 170mm;
+  background-color: var(--black);
+  background-image: url("assets/asset_01.svg");
+  background-size: 24mm 24mm;
+  overflow: hidden;
+  direction: ltr;
+  font-family: 'Cairo', 'Tajawal', sans-serif;
+  color: var(--cream);
+}
+.box-trim-origin {
+  position: absolute;
+  left: 3mm;
+  top: 3mm;
+  width: 186mm;
+  height: 164mm;
+}
+.box-panel {
+  position: absolute;
+  direction: rtl;
+  overflow: hidden;
+}
+.bx-front { left: 12mm; top: 37mm; width: 65mm; height: 90mm; padding: 4.5mm 4mm; display: flex; flex-direction: column; align-items: center; justify-content: space-between; text-align: center; }
+.bx-back  { left: 99mm; top: 37mm; width: 65mm; height: 90mm; padding: 4mm 3.8mm; display: flex; flex-direction: column; justify-content: space-between; }
+.bx-sideL { left: 77mm; top: 37mm; width: 22mm; height: 90mm; display: flex; align-items: center; justify-content: center; }
+.bx-sideR { left: 164mm; top: 37mm; width: 22mm; height: 90mm; display: flex; align-items: center; justify-content: center; }
+.bx-top   { left: 99mm; top: 15mm; width: 65mm; height: 22mm; display: flex; align-items: center; justify-content: center; transform: rotate(180deg); overflow: visible; }
+
+.bx-front-frame {
+  width: 100%;
+  height: 100%;
+  border: 0.45mm solid rgba(212, 175, 55, 0.85);
+  border-radius: 2.2mm;
+  padding: 3.4mm 2.6mm 2.6mm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  background: radial-gradient(circle at 50% 45%, rgba(212, 175, 55, 0.11), transparent 70%);
+  overflow: visible;
+}
+.bx-logo { width: 24mm; height: auto; display: block; margin-top: 0.4mm; }
+.bx-title {
+  font-family: 'Amiri', serif;
+  font-weight: 700;
+  font-size: 22.5pt;
+  line-height: 1.02;
+  color: #D4AF37;
+}
+.bx-hero-frame {
+  width: 50mm;
+  height: 29mm;
+  border-radius: 2.4mm;
+  overflow: hidden;
+  border: 0.55mm solid #D4AF37;
+  box-shadow: 0 1.4mm 3.5mm rgba(0, 0, 0, 0.55);
+  flex-shrink: 0;
+  background: #1A120B;
+}
+.bx-hero-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.bx-tagline {
+  font-size: 6.9pt;
+  font-weight: 700;
+  color: var(--gold-light);
+  line-height: 1.25;
+}
+.bx-badges {
+  display: flex;
+  gap: 1.2mm;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-size: 6.1pt;
+  font-weight: 800;
+}
+.bx-badge {
+  border-radius: 99mm;
+  padding: 0.55mm 1.9mm;
+  color: #FAF4E8;
+  background: rgba(197, 160, 89, 0.2);
+  border: 0.3mm solid var(--gold);
+}
+.bx-badge.b-coral { background: #8B1E24; border-color: #D4AF37; color: #FAF4E8; }
+.bx-badge.b-teal  { background: #165B5B; border-color: #D4AF37; color: #FAF4E8; }
+.bx-badge.b-mango { background: #C78214; border-color: #F4E8C1; color: #1A120B; }
+.bx-meta-line {
+  font-size: 6.4pt;
+  font-weight: 800;
+  color: #D4AF37;
+}
+
+/* Back panel */
+.bx-back-frame {
+  width: 100%;
+  height: 100%;
+  border: 0.35mm solid rgba(197, 160, 89, 0.55);
+  border-radius: 2mm;
+  padding: 3mm 2.8mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.bx-back-h {
+  font-weight: 800;
+  font-size: 8.6pt;
+  color: var(--gold-bright);
+  text-align: center;
+  line-height: 1.25;
+}
+.bx-back-body {
+  font-size: 6.2pt;
+  line-height: 1.4;
+  color: var(--cream);
+  text-align: center;
+}
+.bx-icons-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2mm 1.6mm;
+  font-size: 5.9pt;
+  font-weight: 700;
+  color: var(--gold-light);
+}
+.bx-ico-item {
+  display: flex;
+  align-items: center;
+  gap: 1.1mm;
+  background: rgba(255,255,255,0.06);
+  border: 0.3mm solid rgba(197,160,89,0.4);
+  border-radius: 1.2mm;
+  padding: 0.85mm 1.3mm;
+}
+.bx-ico-item .cat-ico { width: 3mm; height: 3mm; color: var(--gold-bright); flex-shrink: 0; }
+.bx-ico-item.ico-a { border-color: #C96B28; }
+.bx-ico-item.ico-a .cat-ico { color: #D9863B; }
+.bx-ico-item.ico-d { border-color: #1B6B68; }
+.bx-ico-item.ico-d .cat-ico { color: #36A19C; }
+.bx-ico-item.ico-p { border-color: #B8333A; }
+.bx-ico-item.ico-p .cat-ico { color: #D9555C; }
+.bx-ico-item.ico-w { border-color: #E0A628; }
+.bx-ico-item.ico-w .cat-ico { color: #E0A628; }
+.bx-win-line {
+  text-align: center;
+  font-size: 6.3pt;
+  font-weight: 800;
+  color: var(--gold-bright);
+}
+.bx-back-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2mm;
+}
+.bx-qr-col { display: flex; flex-direction: column; align-items: center; gap: 0.8mm; }
+.bx-qr-tile { width: 17mm; height: 17mm; padding: 1.6mm; }
+.bx-qr-lbl { font-size: 5pt; color: var(--gold-light); font-weight: 700; text-align: center; }
+.bx-barcode {
+  width: 30mm;
+  height: 18mm;
+  background: #FFFFFF;
+  color: #1A120B;
+  border-radius: 1mm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 6.5pt;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  direction: ltr;
+}
+.bx-barcode-bars {
+  width: 24mm;
+  height: 9mm;
+  background: repeating-linear-gradient(90deg, #1A120B 0 1.2px, transparent 1.2px 2.6px, #1A120B 2.6px 3.3px, transparent 3.3px 5px);
+  margin-bottom: 1mm;
+}
+.bx-copy {
+  font-size: 5pt;
+  color: rgba(244, 232, 193, 0.72);
+  text-align: center;
+}
+
+/* Side panels rotated 90deg */
+.bx-side-text {
+  transform: rotate(-90deg);
+  white-space: nowrap;
+  font-size: 8pt;
+  font-weight: 800;
+  color: var(--gold-bright);
+  letter-spacing: 0.2px;
+}
+.bx-sideR .bx-side-text {
+  transform: rotate(90deg);
+  font-size: 7pt;
+  color: var(--gold-light);
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top right, #2D1B0E 0%, #1A120B 55%, #120C07 100%);
+  color: var(--cream);
+  font-family: 'Cairo', 'Tajawal', sans-serif;
+}
+.wrap { max-width: 1200px; margin: 0 auto; padding: 28px 20px 60px; }
+.hero {
+  display: grid; grid-template-columns: 1.2fr 0.9fr; gap: 32px; align-items: center;
+  padding: 28px; border: 1.5px solid rgba(212,175,55,0.5); border-radius: 20px;
+  background: radial-gradient(circle at top left, rgba(158,37,45,0.14), transparent 45%),
+              radial-gradient(circle at bottom right, rgba(22,91,91,0.14), transparent 45%),
+              rgba(26,18,11,0.82);
+}
+.hero-tag {
+  display: inline-block; padding: 4px 14px; border-radius: 99px;
+  border: 1px solid var(--gold); color: var(--gold-bright); font-size: 13px; font-weight: 700; margin-bottom: 10px;
+}
+.hero h1 { font-family: 'Amiri', serif; font-size: 58px; margin: 0 0 8px; color: var(--gold-bright); line-height: 1.05; }
+.hero p { font-size: 17px; color: var(--gold-light); margin: 0 0 18px; line-height: 1.7; }
+.hero-pills { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+.pill { background: rgba(197,160,89,0.12); border: 1px solid rgba(197,160,89,0.45); padding: 6px 14px; border-radius: 10px; font-size: 13px; font-weight: 700; }
+.btn-gold {
+  background: linear-gradient(135deg, var(--gold-bright), var(--gold)); color: var(--black);
+  border: none; padding: 12px 24px; border-radius: 12px; font-family: inherit; font-size: 15px; font-weight: 800; cursor: pointer;
+}
+.btn-gold:hover { filter: brightness(1.08); }
+.btn-ghost {
+  background: rgba(255,255,255,0.08); color: var(--gold-light);
+  border: 1px solid rgba(212,175,55,0.5); padding: 8px 14px; border-radius: 10px;
+  font-family: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.btn-ghost:hover { background: rgba(212,175,55,0.18); }
+
+/* CSS 3D Box Mockup */
+.stage-3d { perspective: 950px; display: flex; justify-content: center; align-items: center; min-height: 360px; }
+.box-3d {
+  position: relative; width: 65mm; height: 90mm; transform-style: preserve-3d;
+  transform: rotateY(-24deg) rotateX(10deg); transition: transform 0.6s ease;
+  animation: gentleSpin 11s ease-in-out infinite;
+}
+.stage-3d:hover .box-3d { animation-play-state: paused; transform: rotateY(-38deg) rotateX(12deg) scale(1.03); }
+@keyframes gentleSpin {
+  0%, 100% { transform: rotateY(-24deg) rotateX(10deg); }
+  50% { transform: rotateY(18deg) rotateX(7deg); }
+}
+.face-3d {
+  position: absolute; backface-visibility: hidden;
+  background-color: var(--black); background-image: url("assets/asset_01.svg"); background-size: 24mm 24mm;
+  border: 0.4mm solid rgba(197,160,89,0.55); overflow: hidden;
+}
+.face-front { width: 65mm; height: 90mm; transform: translateZ(11mm); }
+.face-front .bx-front { left: 0; top: 0; }
+.face-side { width: 22mm; height: 90mm; left: 21.5mm; transform: rotateY(90deg) translateZ(32.5mm); display:flex; align-items:center; justify-content:center; }
+.face-side-l { width: 22mm; height: 90mm; left: 21.5mm; transform: rotateY(-90deg) translateZ(32.5mm); display:flex; align-items:center; justify-content:center; }
+.face-top { width: 65mm; height: 22mm; top: 34mm; transform: rotateX(90deg) translateZ(45mm); display:flex; align-items:center; justify-content:center; }
+
+.sec-h { font-family: 'Amiri', serif; font-size: 30px; color: var(--gold-bright); margin: 42px 0 14px; }
+.filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+.flt-btn {
+  background: rgba(255,255,255,0.05); color: var(--gold-light);
+  border: 1px solid rgba(197,160,89,0.35); padding: 7px 14px; border-radius: 99px;
+  font-family: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.flt-btn.active { background: linear-gradient(135deg, #C78214, #D4AF37); color: var(--black); border-color: #F4E8C1; }
+.flt-btn[data-cat="A"].active { background: linear-gradient(135deg, #9E3F19, #C96B28); color: #FAF4E8; border-color: #D4AF37; }
+.flt-btn[data-cat="D"].active { background: linear-gradient(135deg, #165B5B, #1F3A5F); color: #FAF4E8; border-color: #D4AF37; }
+.flt-btn[data-cat="P"].active { background: linear-gradient(135deg, #8B1E24, #B8333A); color: #FAF4E8; border-color: #D4AF37; }
+.flt-btn[data-cat="W"].active { background: linear-gradient(135deg, #C78214, #E0A628); color: #1A120B; border-color: #2D1B0E; }
+.flt-btn[data-cat="X"].active { background: #1A120B; color: #D4AF37; border-color: #D4AF37; }
+
+.cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(63mm, 1fr)); gap: 18px; justify-items: center; }
+.flip-slot { width: 63mm; height: 88mm; perspective: 900px; cursor: pointer; }
+.flip-slot.hidden { display: none; }
+.flip-inner { position: relative; width: 100%; height: 100%; transition: transform 0.55s; transform-style: preserve-3d; }
+.flip-slot.flipped .flip-inner { transform: rotateY(180deg); }
+.flip-face { position: absolute; inset: 0; backface-visibility: hidden; border-radius: 3mm; box-shadow: 0 10px 24px rgba(0,0,0,0.45); }
+.flip-back { transform: rotateY(180deg); }
+
+.lf-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(63mm, 1fr)); gap: 16px; justify-items: center; }
+.lf-single { width: 63mm; height: 88mm; border-radius: 3mm; overflow: hidden; position: relative; box-shadow: 0 8px 22px rgba(0,0,0,0.4); }
+.lf-single .leaflet-panel { position: static; width: 63mm; height: 88mm; padding: 4.5mm !important; }
+
+.specs-tbl {
+  width: 100%; border-collapse: collapse; background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(197,160,89,0.3); border-radius: 12px; overflow: hidden;
+}
+.specs-tbl th, .specs-tbl td { padding: 11px 14px; border-bottom: 1px solid rgba(197,160,89,0.18); text-align: right; font-size: 14px; }
+.specs-tbl th { color: var(--gold-bright); background: rgba(197,160,89,0.08); }
+
+/* Live Play Companion Modal */
+.modal {
+  position: fixed; inset: 0; background: rgba(10,6,3,0.9);
+  display: none; align-items: center; justify-content: center; z-index: 99; padding: 14px; overflow-y: auto;
+}
+.modal.open { display: flex; }
+.play-shell {
+  width: 100%; max-width: 780px; background: #1A120B; border: 1.5px solid #D4AF37;
+  border-radius: 18px; padding: 18px; display: flex; flex-direction: column; gap: 14px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.75);
+}
+.play-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.play-top h3 { margin: 0; font-family: 'Amiri', serif; font-size: 26px; color: #D4AF37; }
+.play-pool { display: flex; gap: 6px; flex-wrap: wrap; }
+.pool-btn {
+  padding: 5px 11px; border-radius: 99px; border: 1px solid rgba(212,175,55,0.4);
+  background: rgba(255,255,255,0.06); color: #F4E8C1; font-family: inherit; font-size: 12px; font-weight: 700; cursor: pointer;
+}
+.pool-btn.active { background: #D4AF37; color: #1A120B; border-color: #F4E8C1; }
+.play-grid { display: grid; grid-template-columns: auto 1fr; gap: 20px; align-items: center; }
+.card-stage { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.peek-wrap { position: relative; }
+.peek-cover {
+  position: absolute; inset: 0; border-radius: 3mm; background: #1A120B;
+  border: 2px solid #D4AF37; display: none; flex-direction: column; align-items: center; justify-content: center;
+  gap: 8px; text-align: center; padding: 14px; z-index: 5; color: #F4E8C1; font-weight: 800;
+}
+.peek-wrap.hidden-card .peek-cover { display: flex; }
+.side-panel { display: flex; flex-direction: column; gap: 12px; }
+.timer-box {
+  background: rgba(255,255,255,0.04); border: 1px solid rgba(212,175,55,0.45);
+  border-radius: 14px; padding: 14px; text-align: center;
+}
+.timer-num { font-size: 48px; font-weight: 900; color: #D4AF37; line-height: 1; font-variant-numeric: tabular-nums; }
+.timer-num.urgent { color: #E05A5A; }
+.timer-bar-bg { height: 8px; border-radius: 99px; background: rgba(255,255,255,0.1); overflow: hidden; margin: 10px 0 12px; }
+.timer-bar { height: 100%; width: 100%; background: linear-gradient(90deg, #B8333A, #D4AF37, #1B6B68); transition: width 0.25s linear; }
+.row-btns { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.scores { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.team-card {
+  background: rgba(255,255,255,0.04); border: 1px solid rgba(197,160,89,0.4);
+  border-radius: 12px; padding: 10px; text-align: center;
+}
+.team-name { font-size: 13px; font-weight: 800; color: #F4E8C1; }
+.team-score { font-size: 30px; font-weight: 900; color: #D4AF37; margin: 4px 0; }
+.sc-btns { display: flex; gap: 5px; justify-content: center; }
+.sc-btn {
+  border: 1px solid #C5A059; background: #2D1B0E; color: #F4E8C1;
+  border-radius: 7px; padding: 4px 9px; font-family: inherit; font-weight: 800; font-size: 12px; cursor: pointer;
+}
+.sc-btn:hover { background: #D4AF37; color: #1A120B; }
+
+@media (max-width: 820px) {
+  .hero { grid-template-columns: 1fr; }
+  .play-grid { grid-template-columns: 1fr; justify-items: center; }
+}
+</style></head><body>
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <div class="hero-tag">ألعاب الأفندي • كافيه عماد أفندي</div>
+      <h1>فهّمني!</h1>
+      <p>ارسم… مثّل… ووصّلها قبل ما الوقت يخلص! اضغط على أي كارت بالأسفل لقلبه، أو افتح وضع الجولة المباشرة مع مؤقت ٤٥ ثانية ولوحة السكور.</p>
+      <div class="hero-pills">
+        <span class="pill">٥٦ كارت (٦٣×٨٨ مم)</span>
+        <span class="pill">٤–١٢+ لاعبين (فرق)</span>
+        <span class="pill">٢٠–٤٥ دقيقة</span>
+        <span class="pill">١٢+ سنة</span>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <button class="btn-gold" id="drawBtn">ابدأ جولة + مؤقت ٤٥ ثانية</button>
+      </div>
+    </div>
+    <div class="stage-3d">
+      <div class="box-3d">
+        <div class="face-3d face-front"><div class="box-panel bx-front"><div class="bx-front-frame"><img class="bx-logo" src="assets/asset_02.png" alt="عماد أفندي"><div><div class="bx-title">فهّمني!</div></div><div class="bx-hero-frame"><img src="assets/asset_03.jpg" alt="أصحاب في كافيه عماد أفندي يلعبون فهّمني"></div><div class="bx-tagline">ارسم… مثّل… ووصّلها قبل ما الوقت يخلص!</div><div class="bx-badges"><span class="bx-badge b-coral">١٢+</span><span class="bx-badge b-teal">٤–١٢+ لاعبين</span><span class="bx-badge b-mango">٢٠–٤٥ د</span></div><div class="bx-meta-line">٥٦ كارت • من ألعاب الأفندي</div></div></div></div>
+        <div class="face-3d face-side"><div class="bx-side-text">فهّمني! • عماد أفندي</div></div>
+        <div class="face-3d face-side-l"><div class="bx-side-text" style="transform:rotate(90deg);font-size:6.8pt;color:var(--gold-light)">١٢+ • ٤–١٢+ لاعبين • ٢٠–٤٥ د</div></div>
+        <div class="face-3d face-top"><img src="assets/asset_02.png" style="width:20mm;height:auto;display:block" alt="عماد أفندي"></div>
+      </div>
+    </div>
+  </section>
+
+  <h2 class="sec-h">محتويات الكروت (٥٦ كارت)</h2>
+  <div class="filters"><button class="flt-btn active" data-cat="ALL">الكل (٥٦)</button><button class="flt-btn" data-cat="A">تمثيل صامت (١٦)</button><button class="flt-btn" data-cat="D">شخبطة سريعة (١٦)</button><button class="flt-btn" data-cat="P">صوت وتمثال (١٠)</button><button class="flt-btn" data-cat="W">من غير الكلمة (٨)</button><button class="flt-btn" data-cat="X">عكننة (٤)</button><button class="flt-btn" data-cat="T">الغلاف والـ QR</button><button class="flt-btn" data-cat="B">السكور</button></div>
+  <div class="cards-grid"><div class="flip-slot" data-cat="T" data-code="T00" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed is-dark card-back" data-code="T00"><div class="title-card-inner"><div class="back-accent-bar"></div><img class="t00-logo" src="assets/asset_02.png" alt="عماد أفندي"><div><div class="t00-name">فهّمني!</div><div class="t00-sub">٥٦ كارت • تمثيل وشخبطة على الوقت</div></div><div class="qr-tile t00-qr"><img src="assets/asset_04.svg" alt="QR منيو عماد أفندي"></div><div class="t00-cta">امسح الكود للمنيو وللمؤقت الأونلاين</div><div class="card-footer" style="width:100%"><span class="brand-mark">ألعاب الأفندي</span><span class="code-mark" style="color:rgba(244,232,193,0.75)">T00</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="A" data-code="A01" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-A" data-code="A01"><div class="cat-band band-A"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M4 11l3 1M20 11l-3 1"/></svg><span>تمثيل صامت</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_05.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">١ نقطة</span></div><div class="q q-lg">واحد بيشرب قهوة تركي سخنة واتلسع</div></div><div class="card-bottom"><div class="card-inst">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">A01</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="A" data-code="A02" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-A" data-code="A02"><div class="cat-band band-A"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M4 11l3 1M20 11l-3 1"/></svg><span>تمثيل صامت</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_06.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">١ نقطة</span></div><div class="q q-lg">حد بيدوّر على نضارته وهي فوق راسه</div></div><div class="card-bottom"><div class="card-inst">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">A02</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="A" data-code="A03" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-A" data-code="A03"><div class="cat-band band-A"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M4 11l3 1M20 11l-3 1"/></svg><span>تمثيل صامت</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_07.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">١ نقطة</span></div><div class="q q-md">واحد بيحاول يفتح برطمان مخلل ومش راضي يتفتح</div></div><div class="card-bottom"><div class="card-inst">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">A03</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="A" data-code="A04" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-A" data-code="A04"><div class="cat-band band-A"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M4 11l3 1M20 11l-3 1"/></svg><span>تمثيل صامت</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_08.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div><div class="q q-lg">زبون بينده على الويتر بقاله نص ساعة</div></div><div class="card-bottom"><div class="card-inst">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">A04</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="A" data-code="A05" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-A" data-code="A05"><div class="cat-band band-A"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M4 11l3 1M20 11l-3 1"/></svg><span>تمثيل صامت</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_09.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div><div class="q q-md">واحد بيلعب بلايستيشن وانهزم في الدقيقة ٩٠</div></div><div class="card-bottom"><div class="card-inst">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">A05</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="A" data-code="A06" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-A" data-code="A06"><div class="cat-band band-A"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M4 11l3 1M20 11l-3 1"/></svg><span>تمثيل صامت</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_10.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div><div class="q q-lg">سواق ميكروباص بيلمّ الأجرة وهو سايق</div></div><div class="card-bottom"><div class="card-inst">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">A06</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="A" data-code="A07" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-A" data-code="A07"><div class="cat-band band-A"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M4 11l3 1M20 11l-3 1"/></svg><span>تمثيل صامت</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_11.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div><div class="q q-md">حد داخل البيت متأخر الساعة ٣ الفجر ومش عايز يصحّي حد</div></div><div class="card-bottom"><div class="card-inst">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">A07</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="A" data-code="A08" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-A" data-code="A08"><div class="cat-band band-A"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M4 11l3 1M20 11l-3 1"/></svg><span>تمثيل صامت</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_12.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div><div class="q q-md">واحد بيصور صورة سيلفي والشمس ضرباه في عينه</div></div><div class="card-bottom"><div class="card-inst">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">A08</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="A" data-code="A09" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-A" data-code="A09"><div class="cat-band band-A"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M4 11l3 1M20 11l-3 1"/></svg><span>تمثيل صامت</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_13.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div><div class="q q-lg">حد راكب أسانسير ووقف بيه فجأة</div></div><div class="card-bottom"><div class="card-inst">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">A09</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="A" data-code="A10" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-A" data-code="A10"><div class="cat-band band-A"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M4 11l3 1M20 11l-3 1"/></svg><span>تمثيل صامت</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_14.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div><div class="q q-md">باريستا بيعمل رسمة لاتي آرت وباظت في الآخر</div></div><div class="card-bottom"><div class="card-inst">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">A10</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="A" data-code="A11" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-A" data-code="A11"><div class="cat-band band-A"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M4 11l3 1M20 11l-3 1"/></svg><span>تمثيل صامت</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_15.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div><div class="q q-md">واحد ماشي في الحر وبيعدّي من قدام تكييف محل</div></div><div class="card-bottom"><div class="card-inst">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">A11</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="A" data-code="A12" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-A" data-code="A12"><div class="cat-band band-A"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M4 11l3 1M20 11l-3 1"/></svg><span>تمثيل صامت</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_16.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٣ نقط</span></div><div class="q q-lg">واحد نسي محفظته بعد ما طلب الحساب</div></div><div class="card-bottom"><div class="card-inst">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">A12</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="A" data-code="A13" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-A" data-code="A13"><div class="cat-band band-A"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M4 11l3 1M20 11l-3 1"/></svg><span>تمثيل صامت</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_17.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٣ نقط</span></div><div class="q q-lg">حد بيحكي قصة مرعبة وهو نفسه خايف</div></div><div class="card-bottom"><div class="card-inst">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">A13</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="A" data-code="A14" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-A" data-code="A14"><div class="cat-band band-A"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M4 11l3 1M20 11l-3 1"/></svg><span>تمثيل صامت</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_18.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٣ نقط</span></div><div class="q q-md">لاعب كورة جاب جول وبعدين الحكم لغاه أوفسايد</div></div><div class="card-bottom"><div class="card-inst">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">A14</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="A" data-code="A15" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-A" data-code="A15"><div class="cat-band band-A"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M4 11l3 1M20 11l-3 1"/></svg><span>تمثيل صامت</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_19.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٣ نقط</span></div><div class="q q-lg">واحد بيتخانق مع ناموسة في أوضة ضلمة</div></div><div class="card-bottom"><div class="card-inst">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">A15</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="A" data-code="A16" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-A" data-code="A16"><div class="cat-band band-A"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M4 11l3 1M20 11l-3 1"/></svg><span>تمثيل صامت</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_20.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٣ نقط</span></div><div class="q q-md">حد بيحاول يشرح الطريق لحد وهو أصلاً مش عارفه</div></div><div class="card-bottom"><div class="card-inst">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">A16</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="D" data-code="D01" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-D" data-code="D01"><div class="cat-band band-D"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>شخبطة سريعة</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_21.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">١ نقطة</span></div><div class="q q-lg">فنجان قهوة بوش مظبوط</div></div><div class="card-bottom"><div class="card-inst">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">D01</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="D" data-code="D02" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-D" data-code="D02"><div class="cat-band band-D"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>شخبطة سريعة</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_22.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">١ نقطة</span></div><div class="q q-lg">توك توك طاير فوق مطب</div></div><div class="card-bottom"><div class="card-inst">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">D02</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="D" data-code="D03" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-D" data-code="D03"><div class="cat-band band-D"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>شخبطة سريعة</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_23.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">١ نقطة</span></div><div class="q q-lg">شمسية على بحر بلطيم</div></div><div class="card-bottom"><div class="card-inst">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">D03</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="D" data-code="D04" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-D" data-code="D04"><div class="cat-band band-D"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>شخبطة سريعة</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_24.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">١ نقطة</span></div><div class="q q-lg">قطة نايمة فوق لاب توب</div></div><div class="card-bottom"><div class="card-inst">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">D04</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="D" data-code="D05" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-D" data-code="D05"><div class="cat-band band-D"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>شخبطة سريعة</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_25.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div><div class="q q-lg">عربية فول عليها زحمة الصبح</div></div><div class="card-bottom"><div class="card-inst">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">D05</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="D" data-code="D06" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-D" data-code="D06"><div class="cat-band band-D"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>شخبطة سريعة</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_26.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div><div class="q q-lg">كرواسون بيجري من كوباية آيس كوفي</div></div><div class="card-bottom"><div class="card-inst">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">D06</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="D" data-code="D07" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-D" data-code="D07"><div class="cat-band band-D"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>شخبطة سريعة</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_27.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div><div class="q q-lg">جمل لابس نضارة شمس</div></div><div class="card-bottom"><div class="card-inst">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">D07</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="D" data-code="D08" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-D" data-code="D08"><div class="cat-band band-D"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>شخبطة سريعة</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_28.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div><div class="q q-md">ترابيزة كافيه عليها ٤ موبايلات ومحدش بيكلم حد</div></div><div class="card-bottom"><div class="card-inst">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">D08</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="D" data-code="D09" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-D" data-code="D09"><div class="cat-band band-D"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>شخبطة سريعة</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_29.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div><div class="q q-lg">روبوت بيصب شاي بالنعناع</div></div><div class="card-bottom"><div class="card-inst">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">D09</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="D" data-code="D10" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-D" data-code="D10"><div class="cat-band band-D"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>شخبطة سريعة</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_30.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div><div class="q q-lg">صاروخ طالع من كنكة قهوة</div></div><div class="card-bottom"><div class="card-inst">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">D10</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="D" data-code="D11" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-D" data-code="D11"><div class="cat-band band-D"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>شخبطة سريعة</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_31.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div><div class="q q-lg">كورة بتخبط في إزاز عربية</div></div><div class="card-bottom"><div class="card-inst">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">D11</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="D" data-code="D12" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-D" data-code="D12"><div class="cat-band band-D"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>شخبطة سريعة</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_32.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div><div class="q q-lg">بطيخة بتتقطع نصين في الصيف</div></div><div class="card-bottom"><div class="card-inst">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">D12</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="D" data-code="D13" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-D" data-code="D13"><div class="cat-band band-D"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>شخبطة سريعة</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_33.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٣ نقط</span></div><div class="q q-md">أخطبوط بيلعب طاولة ودومينو في نفس الوقت</div></div><div class="card-bottom"><div class="card-inst">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">D13</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="D" data-code="D14" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-D" data-code="D14"><div class="cat-band band-D"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>شخبطة سريعة</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_34.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٣ نقط</span></div><div class="q q-lg">منبه بيرن وحد بيرمي عليه مخدة</div></div><div class="card-bottom"><div class="card-inst">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">D14</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="D" data-code="D15" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-D" data-code="D15"><div class="cat-band band-D"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>شخبطة سريعة</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_35.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٣ نقط</span></div><div class="q q-md">صينية كنافة بالمكسرات طايرة زي طبق فضائي</div></div><div class="card-bottom"><div class="card-inst">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">D15</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="D" data-code="D16" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-D" data-code="D16"><div class="cat-band band-D"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>شخبطة سريعة</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_36.jpg" alt=""></div><div class="pts-row"><span class="pts-pill">٣ نقط</span></div><div class="q q-lg">فيل بيحاول يستخبى ورا عمود نور</div></div><div class="card-bottom"><div class="card-inst">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">D16</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="P" data-code="P01" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-P" data-code="P01"><div class="cat-band band-P"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9.5 9.5 0 0 1 0 14"/></svg><span>صوت وتمثال</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_37.jpg" alt=""></div><div class="pts-row"><span class="mode-pill">صوت بس</span><span class="pts-pill">٢ نقطة</span></div><div class="q q-lg">ماكينة الإسبريسو وهي بتعمل فوم اللبن</div></div><div class="card-bottom"><div class="card-inst">أصوات فقط بدون كلام!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">P01</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="P" data-code="P02" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-P" data-code="P02"><div class="cat-band band-P"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9.5 9.5 0 0 1 0 14"/></svg><span>صوت وتمثال</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_38.jpg" alt=""></div><div class="pts-row"><span class="mode-pill">صوت بس</span><span class="pts-pill">٢ نقطة</span></div><div class="q q-lg">زحمة إشارة مرور في ساعة الذروة</div></div><div class="card-bottom"><div class="card-inst">أصوات فقط بدون كلام!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">P02</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="P" data-code="P03" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-P" data-code="P03"><div class="cat-band band-P"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9.5 9.5 0 0 1 0 14"/></svg><span>صوت وتمثال</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_39.jpg" alt=""></div><div class="pts-row"><span class="mode-pill">صوت بس</span><span class="pts-pill">٢ نقطة</span></div><div class="q q-lg">ماتش كورة لحظة ضربة جزاء والجون اتصد</div></div><div class="card-bottom"><div class="card-inst">أصوات فقط بدون كلام!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">P03</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="P" data-code="P04" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-P" data-code="P04"><div class="cat-band band-P"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9.5 9.5 0 0 1 0 14"/></svg><span>صوت وتمثال</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_40.jpg" alt=""></div><div class="pts-row"><span class="mode-pill">صوت بس</span><span class="pts-pill">٢ نقطة</span></div><div class="q q-lg">غسالة قديمة داخلة على دورة العصر</div></div><div class="card-bottom"><div class="card-inst">أصوات فقط بدون كلام!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">P04</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="P" data-code="P05" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-P" data-code="P05"><div class="cat-band band-P"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9.5 9.5 0 0 1 0 14"/></svg><span>صوت وتمثال</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_41.jpg" alt=""></div><div class="pts-row"><span class="mode-pill">صوت بس</span><span class="pts-pill">٢ نقطة</span></div><div class="q q-lg">رعد ومطر شديد وباب بيقفل بالهوا</div></div><div class="card-bottom"><div class="card-inst">أصوات فقط بدون كلام!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">P05</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="P" data-code="P06" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-P" data-code="P06"><div class="cat-band band-P"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9.5 9.5 0 0 1 0 14"/></svg><span>صوت وتمثال</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_42.jpg" alt=""></div><div class="pts-row"><span class="mode-pill is-statue">٣ تماثيل</span><span class="pts-pill">٢ نقطة</span></div><div class="q q-sm">واحد بيطلب أوردر ← بيشرب أول بُق ← بيغمّض عينه من الروقان</div></div><div class="card-bottom"><div class="card-inst">٣ وضعيات ثابتة بدون حركة ولا صوت!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">P06</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="P" data-code="P07" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-P" data-code="P07"><div class="cat-band band-P"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9.5 9.5 0 0 1 0 14"/></svg><span>صوت وتمثال</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_43.jpg" alt=""></div><div class="pts-row"><span class="mode-pill is-statue">٣ تماثيل</span><span class="pts-pill">٢ نقطة</span></div><div class="q q-md">صياد بيرمي السنارة ← بتشد جامد ← طلّع جزمة قديمة</div></div><div class="card-bottom"><div class="card-inst">٣ وضعيات ثابتة بدون حركة ولا صوت!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">P07</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="P" data-code="P08" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-P" data-code="P08"><div class="cat-band band-P"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9.5 9.5 0 0 1 0 14"/></svg><span>صوت وتمثال</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_44.jpg" alt=""></div><div class="pts-row"><span class="mode-pill is-statue">٣ تماثيل</span><span class="pts-pill">٢ نقطة</span></div><div class="q q-sm">داخل امتحان ومش مذاكر ← الورقة اتوزعت ← لقى سؤال واحد عارفه</div></div><div class="card-bottom"><div class="card-inst">٣ وضعيات ثابتة بدون حركة ولا صوت!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">P08</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="P" data-code="P09" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-P" data-code="P09"><div class="cat-band band-P"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9.5 9.5 0 0 1 0 14"/></svg><span>صوت وتمثال</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_45.jpg" alt=""></div><div class="pts-row"><span class="mode-pill is-statue">٣ تماثيل</span><span class="pts-pill">٣ نقط</span></div><div class="q q-sm">طبّاخ بيقلب العيش في الهوا ← لزق في السقف ← نزل فوق دماغه</div></div><div class="card-bottom"><div class="card-inst">٣ وضعيات ثابتة بدون حركة ولا صوت!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">P09</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="P" data-code="P10" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-P" data-code="P10"><div class="cat-band band-P"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9.5 9.5 0 0 1 0 14"/></svg><span>صوت وتمثال</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_46.jpg" alt=""></div><div class="pts-row"><span class="mode-pill is-statue">٣ تماثيل</span><span class="pts-pill">٣ نقط</span></div><div class="q q-md">بطل خارق بيلبس العباءة ← بيحاول يطير ← وقع على الكنبة</div></div><div class="card-bottom"><div class="card-inst">٣ وضعيات ثابتة بدون حركة ولا صوت!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">P10</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="W" data-code="W01" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-W" data-code="W01"><div class="cat-band band-W"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>من غير الكلمة!</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_47.jpg" alt=""></div><div class="w-target">القهوة التركي</div><div class="w-ban-lbl">ممنوع تقول الكلمات دي:</div><div class="w-ban-list"><span class="w-ban">كنكة</span><span class="w-ban">بن</span><span class="w-ban">فنجان</span></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div></div><div class="card-bottom"><div class="card-inst">اشرح الكلمة بدون أي كلمة من الممنوعات!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">W01</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="W" data-code="W02" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-W" data-code="W02"><div class="cat-band band-W"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>من غير الكلمة!</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_48.jpg" alt=""></div><div class="w-target">بحر بلطيم</div><div class="w-ban-lbl">ممنوع تقول الكلمات دي:</div><div class="w-ban-list"><span class="w-ban">كفر الشيخ</span><span class="w-ban">مصيف</span><span class="w-ban">شط</span></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div></div><div class="card-bottom"><div class="card-inst">اشرح الكلمة بدون أي كلمة من الممنوعات!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">W02</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="W" data-code="W03" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-W" data-code="W03"><div class="cat-band band-W"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>من غير الكلمة!</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_49.jpg" alt=""></div><div class="w-target">الميكروباص</div><div class="w-ban-lbl">ممنوع تقول الكلمات دي:</div><div class="w-ban-list"><span class="w-ban">أجرة</span><span class="w-ban">سواق</span><span class="w-ban">موقف</span></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div></div><div class="card-bottom"><div class="card-inst">اشرح الكلمة بدون أي كلمة من الممنوعات!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">W03</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="W" data-code="W04" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-W" data-code="W04"><div class="cat-band band-W"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>من غير الكلمة!</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_50.jpg" alt=""></div><div class="w-target">البلايستيشن</div><div class="w-ban-lbl">ممنوع تقول الكلمات دي:</div><div class="w-ban-list"><span class="w-ban">دراع</span><span class="w-ban">كورة</span><span class="w-ban">شاشة</span></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div></div><div class="card-bottom"><div class="card-inst">اشرح الكلمة بدون أي كلمة من الممنوعات!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">W04</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="W" data-code="W05" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-W" data-code="W05"><div class="cat-band band-W"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>من غير الكلمة!</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_51.jpg" alt=""></div><div class="w-target">رمضان</div><div class="w-ban-lbl">ممنوع تقول الكلمات دي:</div><div class="w-ban-list"><span class="w-ban">صيام</span><span class="w-ban">فانوس</span><span class="w-ban">مدفع</span></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div></div><div class="card-bottom"><div class="card-inst">اشرح الكلمة بدون أي كلمة من الممنوعات!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">W05</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="W" data-code="W06" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-W" data-code="W06"><div class="cat-band band-W"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>من غير الكلمة!</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_52.jpg" alt=""></div><div class="w-target">الفول والطعمية</div><div class="w-ban-lbl">ممنوع تقول الكلمات دي:</div><div class="w-ban-list"><span class="w-ban">فطار</span><span class="w-ban">عيش</span><span class="w-ban">عربية</span></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div></div><div class="card-bottom"><div class="card-inst">اشرح الكلمة بدون أي كلمة من الممنوعات!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">W06</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="W" data-code="W07" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-W" data-code="W07"><div class="cat-band band-W"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>من غير الكلمة!</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_53.jpg" alt=""></div><div class="w-target">الامتحان</div><div class="w-ban-lbl">ممنوع تقول الكلمات دي:</div><div class="w-ban-list"><span class="w-ban">لجنة</span><span class="w-ban">مذاكرة</span><span class="w-ban">درجات</span></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div></div><div class="card-bottom"><div class="card-inst">اشرح الكلمة بدون أي كلمة من الممنوعات!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">W07</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="W" data-code="W08" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-W" data-code="W08"><div class="cat-band band-W"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>من غير الكلمة!</span></div><div class="card-body"><div class="comic-frame"><img loading="lazy" decoding="async" src="assets/asset_54.jpg" alt=""></div><div class="w-target">السهرة</div><div class="w-ban-lbl">ممنوع تقول الكلمات دي:</div><div class="w-ban-list"><span class="w-ban">بالليل</span><span class="w-ban">صحاب</span><span class="w-ban">كافيه</span></div><div class="pts-row"><span class="pts-pill">٢ نقطة</span></div></div><div class="card-bottom"><div class="card-inst">اشرح الكلمة بدون أي كلمة من الممنوعات!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">W08</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="X" data-code="X01" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed is-dark is-action" data-code="X01"><div class="action-frame"><div class="action-badge"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>كارت عكننة</span></div><div class="action-title">إيد واحدة!</div><div class="comic-frame is-x"><img loading="lazy" decoding="async" src="assets/asset_55.jpg" alt=""></div><div class="q panel-text">الممثل أو الرسام يستخدم إيد واحدة بس طول الجولة (أو الإيد الشمال لو بيكتب باليمين!).</div><div class="action-bottom"><div class="action-note">العبه قبل بداية جولة الخصم • مرة واحدة</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">X01</span></div></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="X" data-code="X02" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed is-dark is-action" data-code="X02"><div class="action-frame"><div class="action-badge"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>كارت عكننة</span></div><div class="action-title">سرقة النقطة!</div><div class="comic-frame is-x"><img loading="lazy" decoding="async" src="assets/asset_56.jpg" alt=""></div><div class="q panel-text">لو الفريق فشل يخمن في ٤٥ ثانية، فريقكم ليه تخمين واحد فوري يسرق بيه نقط الكارت!</div><div class="action-bottom"><div class="action-note">العبه قبل بداية جولة الخصم • مرة واحدة</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">X02</span></div></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="X" data-code="X03" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed is-dark is-action" data-code="X03"><div class="action-frame"><div class="action-badge"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>كارت عكننة</span></div><div class="action-title">نص الوقت!</div><div class="comic-frame is-x"><img loading="lazy" decoding="async" src="assets/asset_57.jpg" alt=""></div><div class="q panel-text">الجولة دي في ٢٥ ثانية بس… بس لو الفريق خمن صح ياخد ضعف النقط!</div><div class="action-bottom"><div class="action-note">العبه قبل بداية جولة الخصم • مرة واحدة</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">X03</span></div></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="X" data-code="X04" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed is-dark is-action" data-code="X04"><div class="action-frame"><div class="action-badge"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>كارت عكننة</span></div><div class="action-title">اتنين في واحد!</div><div class="comic-frame is-x"><img loading="lazy" decoding="async" src="assets/asset_58.jpg" alt=""></div><div class="q panel-text">اتنين من الفريق يمثلوا المشهد سوا أو يمسكوا نفس القلم ويرسموا مع بعض!</div><div class="action-bottom"><div class="action-note">العبه قبل بداية جولة الخصم • مرة واحدة</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">X04</span></div></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div><div class="flip-slot" data-cat="B" data-code="B00" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-face flip-front"><div class="card-trim-clip"><div class="card-bleed card-cat-B" data-code="B00"><div class="cat-band band-B"><svg viewBox="0 0 24 24" class="cat-ico" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span>السكور وتحديكم</span></div><div class="card-body"><div class="score-grid"><div class="score-box"><b>فريق (١)</b></div><div class="score-box"><b>فريق (٢)</b></div></div><div class="blank-lbl">أو اكتب تحدي جديد بقلم رصاص:</div><div class="blank-lines"><div class="blank-line"></div><div class="blank-line"></div><div class="blank-line"></div></div></div><div class="card-bottom"><div class="card-inst">أول فريق يوصل لـ ٢٠ نقطة يكسب السهرة!</div><div class="card-footer"><span class="brand-mark">عماد أفندي</span><span class="code-mark">B00</span></div></div></div></div></div><div class="flip-face flip-back"><div class="card-trim-clip"><div class="card-bleed card-back is-dark"><div class="back-frame-outer"><div class="back-frame-inner"><div class="back-accent-bar"></div><img class="back-logo" src="assets/asset_02.png" alt="عماد أفندي"><div class="back-ornament"></div><div class="back-title">فهّمني!</div><div class="back-sub">ألعاب الأفندي • كافيه عماد أفندي</div><div class="back-accent-bar"></div></div></div></div></div></div></div></div></div>
+
+  <h2 class="sec-h">كتيب القواعد (٤ صفحات — ١٢٦×٨٨ مم مطوي)</h2>
+  <div class="lf-grid">
+    <div class="lf-single"><div class="leaflet-panel left dark"><div class="lf-box lf-cover"><div class="back-accent-bar"></div><img src="assets/asset_02.png" style="width:27mm;height:auto;display:block" alt="عماد أفندي"><div style="font-family:'Amiri',serif;font-weight:700;font-size:23pt;color:#D4AF37;line-height:1.1">فهّمني!</div><div style="width:22mm;height:0.35mm;background:var(--gold)"></div><div style="font-size:9pt;font-weight:800;color:var(--gold-light)">ارسم… مثّل… ووصّلها!</div><div style="font-size:6.8pt;font-weight:700;color:#D4AF37;margin-top:1.5mm">٥٦ كارت • ٤–١٢+ لاعبين • ١٢+ سنة</div><div class="back-accent-bar"></div></div></div></div>
+    <div class="lf-single"><div class="leaflet-panel right light"><div class="lf-box" style="border:0.35mm solid rgba(197,160,89,0.55);border-radius:1.8mm;padding:3.4mm 3mm;"><div><div class="lf-h">التحضير ونظام الفرق</div><ul class="lf-list" style="font-size:7pt;gap:1.9mm"><li>اتقسموا فريقين (أو ٣ فرق للقعدة الكبيرة) واختاروا اسم لكل فريق.</li><li>جهّزوا ورقة وقلم للرسم ومؤقت ٤٥ ثانية (أو استخدموا المؤقت التفاعلي من الـ QR).</li><li>وزّعوا كروت «عكننة» بالتساوي على الفرق (لكل فريق كارتين).</li><li>في الدور: واحد من الفريق يسحب كارت ويوصّله لفريقه قبل ما ٤٥ ثانية تخلص.</li><li>الفريق خمّن صح؟ ياخد نقط الكارت المكتوبة عليه (١ أو ٢ أو ٣ نقط).</li></ul></div><div class="lf-foot" style="color:var(--muted)">ألعاب الأفندي • صفحة ٢</div></div></div></div>
+    <div class="lf-single"><div class="leaflet-panel left light"><div class="lf-box" style="border:0.35mm solid rgba(197,160,89,0.55);border-radius:1.8mm;padding:3mm 2.8mm;"><div><div class="lf-h" style="font-size:10.3pt">أنواع الكروت (٥٦ كارت)</div><div class="lf-types"><div class="lf-type-row"><span class="lf-dot" style="background:#B8521E"></span><span><strong>تمثيل صامت (١٦):</strong> مثّل الموقف بإشارات وجسمك فقط بدون أي كلمة أو صوت.</span></div><div class="lf-type-row"><span class="lf-dot" style="background:#165B5B"></span><span><strong>شخبطة سريعة (١٦):</strong> ارسم الفكرة على ورقة بسرعة بدون كتابة حروف أو أرقام.</span></div><div class="lf-type-row"><span class="lf-dot" style="background:#9E252D"></span><span><strong>صوت وتمثال (١٠):</strong> ٥ كروت «صوت بس» (بدون حركة) + ٥ كروت «٣ تماثيل» (٣ وضعيات ثابتة).</span></div><div class="lf-type-row"><span class="lf-dot" style="background:#C78214"></span><span><strong>من غير الكلمة! (٨):</strong> اشرح الكلمة الرئيسية بالكلام بس ممنوع تنطق الكلمات الـ ٣ الممنوعة.</span></div><div class="lf-type-row"><span class="lf-dot" style="background:#1A120B;box-shadow:0 0 0 0.35mm #D4AF37"></span><span><strong>كروت عكننة (٤):</strong> تُلعب قبل دور الخصم لتصعيب الجولة أو سرقة النقط!</span></div></div></div><div class="lf-foot" style="color:var(--muted)">ألعاب الأفندي • صفحة ٣</div></div></div></div>
+    <div class="lf-single"><div class="leaflet-panel right dark"><div class="lf-box" style="border:0.35mm solid rgba(197,160,89,0.5);border-radius:1.8mm;padding:3mm 2.8mm;"><div><div class="lf-h" style="font-size:10.5pt">نهاية السهرة والفوز</div><ul class="lf-list" style="font-size:6.6pt;gap:1.2mm;color:var(--cream)"><li>سجّلوا نقط كل جولة على كارت السكور (أو في المؤقت الأونلاين).</li><li>أول فريق يوصل لـ <strong>٢٠ نقطة</strong> — أو صاحب أعلى سكور لما تطلبوا الحساب — هو <strong>«ملوك الفهم»</strong>!</li><li>فريقك ماعرفش؟ كارت الخصم <strong>«سرقة النقطة»</strong> يخلي أي غلطة تقلب النتيجة!</li></ul></div><div class="lf-tip">نصيحة الأفندي: القلم والموبايل جاهزين… والضحك في عماد أفندي مضمون!</div><div style="display:flex;align-items:center;justify-content:center;gap:2.5mm"><div class="qr-tile" style="width:15mm;height:15mm;padding:1.4mm"><img src="assets/asset_04.svg" alt="QR"></div><div style="font-size:6.3pt;font-weight:700;color:var(--gold-light);line-height:1.4">امسح الكود<br>للمنيو والمؤقت<br>الأونلاين</div></div><div class="lf-foot" style="white-space:nowrap;font-size:5.6pt">ألعاب الأفندي • عماد أفندي، كفر الشيخ © 2026</div></div></div></div>
+  </div>
+
+  <h2 class="sec-h">المواصفات الفنية والطباعة</h2>
+  <table class="specs-tbl">
+    <tr><th>العنصر</th><th>المواصفة المعتمدة (نفس اسطمبة لعبة «على الرايق»)</th></tr>
+    <tr><td>الكروت (٥٦ كارت)</td><td>٦٣×٨٨ مم (Poker) + ٣ مم Bleed — ورق كوشيه ٣٥٠ جم مطفي + تدوير أركان ٣ مم</td></tr>
+    <tr><td>توزيع الكروت</td><td>١٦ تمثيل صامت + ١٦ شخبطة سريعة + ١٠ صوت وتمثال + ٨ من غير الكلمة + ٤ عكننة + ١ غلاف QR + ١ سكور</td></tr>
+    <tr><td>العلبة (Reverse Tuck)</td><td>داخلي ٦٥×٩٠×٢٢ مم — مفرد ١٨٦×١٦٤ مم — كرتون ٣٥٠ جم مطفي (بصمة ذهبي اختيارية على الاسم)</td></tr>
+    <tr><td>كتيب القواعد</td><td>١٢٦×٨٨ مم مفرود (مطوي لـ ٦٣×٨٨ مم) — ورق ١٥٠ جم طباعة وش وظهر</td></tr>
+  </table>
+</div>
+
+<div class="modal" id="playModal" onclick="if(event.target===this)closePlay()">
+  <div class="play-shell">
+    <div class="play-top">
+      <h3>وضع الجولة المباشرة — فهّمني!</h3>
+      <button class="btn-ghost" onclick="closePlay()">إغلاق ✕</button>
+    </div>
+    <div class="play-pool" id="playPool">
+      <button class="pool-btn active" data-p="ALL">الكل</button>
+      <button class="pool-btn" data-p="A">تمثيل</button>
+      <button class="pool-btn" data-p="D">شخبطة</button>
+      <button class="pool-btn" data-p="P">صوت وتمثال</button>
+      <button class="pool-btn" data-p="W">من غير الكلمة</button>
+      <button class="pool-btn" data-p="X">عكننة</button>
+    </div>
+    <div class="play-grid">
+      <div class="card-stage">
+        <div class="peek-wrap" id="peekWrap">
+          <div id="randCardSlot" class="card-trim-clip" style="box-shadow:0 12px 32px rgba(0,0,0,0.6)"></div>
+          <div class="peek-cover">
+            <div>الكارت مخفي عن الفريق!</div>
+            <button class="btn-gold" onclick="togglePeek()">إظهار الكارت للممثل</button>
+          </div>
+        </div>
+        <div class="row-btns">
+          <button class="btn-gold" onclick="drawRandom()">كارت تاني</button>
+          <button class="btn-ghost" id="peekBtn" onclick="togglePeek()">إخفاء الكارت</button>
+        </div>
+      </div>
+      <div class="side-panel">
+        <div class="timer-box">
+          <div class="timer-num" id="timerNum">45</div>
+          <div class="timer-bar-bg"><div class="timer-bar" id="timerBar"></div></div>
+          <div class="row-btns" style="margin-bottom:8px">
+            <button class="btn-gold" id="timerToggleBtn" onclick="toggleTimer()">ابدأ</button>
+            <button class="btn-ghost" onclick="resetTimer(45)">٤٥ ث</button>
+            <button class="btn-ghost" onclick="resetTimer(25)">٢٥ ث</button>
+          </div>
+        </div>
+        <div class="scores">
+          <div class="team-card">
+            <div class="team-name">فريق (١)</div>
+            <div class="team-score" id="score1">0</div>
+            <div class="sc-btns">
+              <button class="sc-btn" onclick="addScore(1,1)">+١</button>
+              <button class="sc-btn" onclick="addScore(1,2)">+٢</button>
+              <button class="sc-btn" onclick="addScore(1,3)">+٣</button>
+            </div>
+          </div>
+          <div class="team-card">
+            <div class="team-name">فريق (٢)</div>
+            <div class="team-score" id="score2">0</div>
+            <div class="sc-btns">
+              <button class="sc-btn" onclick="addScore(2,1)">+١</button>
+              <button class="sc-btn" onclick="addScore(2,2)">+٢</button>
+              <button class="sc-btn" onclick="addScore(2,3)">+٣</button>
+            </div>
+          </div>
+        </div>
+        <div style="text-align:center">
+          <button class="btn-ghost" onclick="resetScores()">تصفير السكور</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const DECK = [{"code": "T00", "cat": "T", "pts": 0, "html": "<div class=\"card-bleed is-dark card-back\" data-code=\"T00\"><div class=\"title-card-inner\"><div class=\"back-accent-bar\"></div><img class=\"t00-logo\" src=\"assets/asset_02.png\" alt=\"عماد أفندي\"><div><div class=\"t00-name\">فهّمني!</div><div class=\"t00-sub\">٥٦ كارت • تمثيل وشخبطة على الوقت</div></div><div class=\"qr-tile t00-qr\"><img src=\"assets/asset_04.svg\" alt=\"QR منيو عماد أفندي\"></div><div class=\"t00-cta\">امسح الكود للمنيو وللمؤقت الأونلاين</div><div class=\"card-footer\" style=\"width:100%\"><span class=\"brand-mark\">ألعاب الأفندي</span><span class=\"code-mark\" style=\"color:rgba(244,232,193,0.75)\">T00</span></div></div></div>"}, {"code": "A01", "cat": "A", "pts": 1, "html": "<div class=\"card-bleed card-cat-A\" data-code=\"A01\"><div class=\"cat-band band-A\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/><path d=\"M4 11l3 1M20 11l-3 1\"/></svg><span>تمثيل صامت</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_05.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">١ نقطة</span></div><div class=\"q q-lg\">واحد بيشرب قهوة تركي سخنة واتلسع</div></div><div class=\"card-bottom\"><div class=\"card-inst\">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">A01</span></div></div></div>"}, {"code": "A02", "cat": "A", "pts": 1, "html": "<div class=\"card-bleed card-cat-A\" data-code=\"A02\"><div class=\"cat-band band-A\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/><path d=\"M4 11l3 1M20 11l-3 1\"/></svg><span>تمثيل صامت</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_06.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">١ نقطة</span></div><div class=\"q q-lg\">حد بيدوّر على نضارته وهي فوق راسه</div></div><div class=\"card-bottom\"><div class=\"card-inst\">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">A02</span></div></div></div>"}, {"code": "A03", "cat": "A", "pts": 1, "html": "<div class=\"card-bleed card-cat-A\" data-code=\"A03\"><div class=\"cat-band band-A\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/><path d=\"M4 11l3 1M20 11l-3 1\"/></svg><span>تمثيل صامت</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_07.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">١ نقطة</span></div><div class=\"q q-md\">واحد بيحاول يفتح برطمان مخلل ومش راضي يتفتح</div></div><div class=\"card-bottom\"><div class=\"card-inst\">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">A03</span></div></div></div>"}, {"code": "A04", "cat": "A", "pts": 2, "html": "<div class=\"card-bleed card-cat-A\" data-code=\"A04\"><div class=\"cat-band band-A\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/><path d=\"M4 11l3 1M20 11l-3 1\"/></svg><span>تمثيل صامت</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_08.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-lg\">زبون بينده على الويتر بقاله نص ساعة</div></div><div class=\"card-bottom\"><div class=\"card-inst\">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">A04</span></div></div></div>"}, {"code": "A05", "cat": "A", "pts": 2, "html": "<div class=\"card-bleed card-cat-A\" data-code=\"A05\"><div class=\"cat-band band-A\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/><path d=\"M4 11l3 1M20 11l-3 1\"/></svg><span>تمثيل صامت</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_09.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-md\">واحد بيلعب بلايستيشن وانهزم في الدقيقة ٩٠</div></div><div class=\"card-bottom\"><div class=\"card-inst\">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">A05</span></div></div></div>"}, {"code": "A06", "cat": "A", "pts": 2, "html": "<div class=\"card-bleed card-cat-A\" data-code=\"A06\"><div class=\"cat-band band-A\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/><path d=\"M4 11l3 1M20 11l-3 1\"/></svg><span>تمثيل صامت</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_10.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-lg\">سواق ميكروباص بيلمّ الأجرة وهو سايق</div></div><div class=\"card-bottom\"><div class=\"card-inst\">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">A06</span></div></div></div>"}, {"code": "A07", "cat": "A", "pts": 2, "html": "<div class=\"card-bleed card-cat-A\" data-code=\"A07\"><div class=\"cat-band band-A\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/><path d=\"M4 11l3 1M20 11l-3 1\"/></svg><span>تمثيل صامت</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_11.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-md\">حد داخل البيت متأخر الساعة ٣ الفجر ومش عايز يصحّي حد</div></div><div class=\"card-bottom\"><div class=\"card-inst\">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">A07</span></div></div></div>"}, {"code": "A08", "cat": "A", "pts": 2, "html": "<div class=\"card-bleed card-cat-A\" data-code=\"A08\"><div class=\"cat-band band-A\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/><path d=\"M4 11l3 1M20 11l-3 1\"/></svg><span>تمثيل صامت</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_12.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-md\">واحد بيصور صورة سيلفي والشمس ضرباه في عينه</div></div><div class=\"card-bottom\"><div class=\"card-inst\">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">A08</span></div></div></div>"}, {"code": "A09", "cat": "A", "pts": 2, "html": "<div class=\"card-bleed card-cat-A\" data-code=\"A09\"><div class=\"cat-band band-A\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/><path d=\"M4 11l3 1M20 11l-3 1\"/></svg><span>تمثيل صامت</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_13.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-lg\">حد راكب أسانسير ووقف بيه فجأة</div></div><div class=\"card-bottom\"><div class=\"card-inst\">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">A09</span></div></div></div>"}, {"code": "A10", "cat": "A", "pts": 2, "html": "<div class=\"card-bleed card-cat-A\" data-code=\"A10\"><div class=\"cat-band band-A\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/><path d=\"M4 11l3 1M20 11l-3 1\"/></svg><span>تمثيل صامت</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_14.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-md\">باريستا بيعمل رسمة لاتي آرت وباظت في الآخر</div></div><div class=\"card-bottom\"><div class=\"card-inst\">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">A10</span></div></div></div>"}, {"code": "A11", "cat": "A", "pts": 2, "html": "<div class=\"card-bleed card-cat-A\" data-code=\"A11\"><div class=\"cat-band band-A\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/><path d=\"M4 11l3 1M20 11l-3 1\"/></svg><span>تمثيل صامت</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_15.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-md\">واحد ماشي في الحر وبيعدّي من قدام تكييف محل</div></div><div class=\"card-bottom\"><div class=\"card-inst\">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">A11</span></div></div></div>"}, {"code": "A12", "cat": "A", "pts": 3, "html": "<div class=\"card-bleed card-cat-A\" data-code=\"A12\"><div class=\"cat-band band-A\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/><path d=\"M4 11l3 1M20 11l-3 1\"/></svg><span>تمثيل صامت</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_16.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٣ نقط</span></div><div class=\"q q-lg\">واحد نسي محفظته بعد ما طلب الحساب</div></div><div class=\"card-bottom\"><div class=\"card-inst\">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">A12</span></div></div></div>"}, {"code": "A13", "cat": "A", "pts": 3, "html": "<div class=\"card-bleed card-cat-A\" data-code=\"A13\"><div class=\"cat-band band-A\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/><path d=\"M4 11l3 1M20 11l-3 1\"/></svg><span>تمثيل صامت</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_17.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٣ نقط</span></div><div class=\"q q-lg\">حد بيحكي قصة مرعبة وهو نفسه خايف</div></div><div class=\"card-bottom\"><div class=\"card-inst\">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">A13</span></div></div></div>"}, {"code": "A14", "cat": "A", "pts": 3, "html": "<div class=\"card-bleed card-cat-A\" data-code=\"A14\"><div class=\"cat-band band-A\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/><path d=\"M4 11l3 1M20 11l-3 1\"/></svg><span>تمثيل صامت</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_18.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٣ نقط</span></div><div class=\"q q-md\">لاعب كورة جاب جول وبعدين الحكم لغاه أوفسايد</div></div><div class=\"card-bottom\"><div class=\"card-inst\">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">A14</span></div></div></div>"}, {"code": "A15", "cat": "A", "pts": 3, "html": "<div class=\"card-bleed card-cat-A\" data-code=\"A15\"><div class=\"cat-band band-A\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/><path d=\"M4 11l3 1M20 11l-3 1\"/></svg><span>تمثيل صامت</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_19.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٣ نقط</span></div><div class=\"q q-lg\">واحد بيتخانق مع ناموسة في أوضة ضلمة</div></div><div class=\"card-bottom\"><div class=\"card-inst\">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">A15</span></div></div></div>"}, {"code": "A16", "cat": "A", "pts": 3, "html": "<div class=\"card-bleed card-cat-A\" data-code=\"A16\"><div class=\"cat-band band-A\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/><path d=\"M4 11l3 1M20 11l-3 1\"/></svg><span>تمثيل صامت</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_20.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٣ نقط</span></div><div class=\"q q-md\">حد بيحاول يشرح الطريق لحد وهو أصلاً مش عارفه</div></div><div class=\"card-bottom\"><div class=\"card-inst\">بدون كلام ولا صوت… ٤٥ ثانية وفريقك يخمن!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">A16</span></div></div></div>"}, {"code": "D01", "cat": "D", "pts": 1, "html": "<div class=\"card-bleed card-cat-D\" data-code=\"D01\"><div class=\"cat-band band-D\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z\"/></svg><span>شخبطة سريعة</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_21.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">١ نقطة</span></div><div class=\"q q-lg\">فنجان قهوة بوش مظبوط</div></div><div class=\"card-bottom\"><div class=\"card-inst\">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">D01</span></div></div></div>"}, {"code": "D02", "cat": "D", "pts": 1, "html": "<div class=\"card-bleed card-cat-D\" data-code=\"D02\"><div class=\"cat-band band-D\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z\"/></svg><span>شخبطة سريعة</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_22.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">١ نقطة</span></div><div class=\"q q-lg\">توك توك طاير فوق مطب</div></div><div class=\"card-bottom\"><div class=\"card-inst\">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">D02</span></div></div></div>"}, {"code": "D03", "cat": "D", "pts": 1, "html": "<div class=\"card-bleed card-cat-D\" data-code=\"D03\"><div class=\"cat-band band-D\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z\"/></svg><span>شخبطة سريعة</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_23.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">١ نقطة</span></div><div class=\"q q-lg\">شمسية على بحر بلطيم</div></div><div class=\"card-bottom\"><div class=\"card-inst\">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">D03</span></div></div></div>"}, {"code": "D04", "cat": "D", "pts": 1, "html": "<div class=\"card-bleed card-cat-D\" data-code=\"D04\"><div class=\"cat-band band-D\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z\"/></svg><span>شخبطة سريعة</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_24.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">١ نقطة</span></div><div class=\"q q-lg\">قطة نايمة فوق لاب توب</div></div><div class=\"card-bottom\"><div class=\"card-inst\">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">D04</span></div></div></div>"}, {"code": "D05", "cat": "D", "pts": 2, "html": "<div class=\"card-bleed card-cat-D\" data-code=\"D05\"><div class=\"cat-band band-D\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z\"/></svg><span>شخبطة سريعة</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_25.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-lg\">عربية فول عليها زحمة الصبح</div></div><div class=\"card-bottom\"><div class=\"card-inst\">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">D05</span></div></div></div>"}, {"code": "D06", "cat": "D", "pts": 2, "html": "<div class=\"card-bleed card-cat-D\" data-code=\"D06\"><div class=\"cat-band band-D\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z\"/></svg><span>شخبطة سريعة</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_26.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-lg\">كرواسون بيجري من كوباية آيس كوفي</div></div><div class=\"card-bottom\"><div class=\"card-inst\">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">D06</span></div></div></div>"}, {"code": "D07", "cat": "D", "pts": 2, "html": "<div class=\"card-bleed card-cat-D\" data-code=\"D07\"><div class=\"cat-band band-D\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z\"/></svg><span>شخبطة سريعة</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_27.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-lg\">جمل لابس نضارة شمس</div></div><div class=\"card-bottom\"><div class=\"card-inst\">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">D07</span></div></div></div>"}, {"code": "D08", "cat": "D", "pts": 2, "html": "<div class=\"card-bleed card-cat-D\" data-code=\"D08\"><div class=\"cat-band band-D\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z\"/></svg><span>شخبطة سريعة</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_28.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-md\">ترابيزة كافيه عليها ٤ موبايلات ومحدش بيكلم حد</div></div><div class=\"card-bottom\"><div class=\"card-inst\">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">D08</span></div></div></div>"}, {"code": "D09", "cat": "D", "pts": 2, "html": "<div class=\"card-bleed card-cat-D\" data-code=\"D09\"><div class=\"cat-band band-D\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z\"/></svg><span>شخبطة سريعة</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_29.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-lg\">روبوت بيصب شاي بالنعناع</div></div><div class=\"card-bottom\"><div class=\"card-inst\">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">D09</span></div></div></div>"}, {"code": "D10", "cat": "D", "pts": 2, "html": "<div class=\"card-bleed card-cat-D\" data-code=\"D10\"><div class=\"cat-band band-D\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z\"/></svg><span>شخبطة سريعة</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_30.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-lg\">صاروخ طالع من كنكة قهوة</div></div><div class=\"card-bottom\"><div class=\"card-inst\">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">D10</span></div></div></div>"}, {"code": "D11", "cat": "D", "pts": 2, "html": "<div class=\"card-bleed card-cat-D\" data-code=\"D11\"><div class=\"cat-band band-D\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z\"/></svg><span>شخبطة سريعة</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_31.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-lg\">كورة بتخبط في إزاز عربية</div></div><div class=\"card-bottom\"><div class=\"card-inst\">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">D11</span></div></div></div>"}, {"code": "D12", "cat": "D", "pts": 2, "html": "<div class=\"card-bleed card-cat-D\" data-code=\"D12\"><div class=\"cat-band band-D\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z\"/></svg><span>شخبطة سريعة</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_32.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-lg\">بطيخة بتتقطع نصين في الصيف</div></div><div class=\"card-bottom\"><div class=\"card-inst\">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">D12</span></div></div></div>"}, {"code": "D13", "cat": "D", "pts": 3, "html": "<div class=\"card-bleed card-cat-D\" data-code=\"D13\"><div class=\"cat-band band-D\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z\"/></svg><span>شخبطة سريعة</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_33.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٣ نقط</span></div><div class=\"q q-md\">أخطبوط بيلعب طاولة ودومينو في نفس الوقت</div></div><div class=\"card-bottom\"><div class=\"card-inst\">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">D13</span></div></div></div>"}, {"code": "D14", "cat": "D", "pts": 3, "html": "<div class=\"card-bleed card-cat-D\" data-code=\"D14\"><div class=\"cat-band band-D\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z\"/></svg><span>شخبطة سريعة</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_34.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٣ نقط</span></div><div class=\"q q-lg\">منبه بيرن وحد بيرمي عليه مخدة</div></div><div class=\"card-bottom\"><div class=\"card-inst\">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">D14</span></div></div></div>"}, {"code": "D15", "cat": "D", "pts": 3, "html": "<div class=\"card-bleed card-cat-D\" data-code=\"D15\"><div class=\"cat-band band-D\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z\"/></svg><span>شخبطة سريعة</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_35.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٣ نقط</span></div><div class=\"q q-md\">صينية كنافة بالمكسرات طايرة زي طبق فضائي</div></div><div class=\"card-bottom\"><div class=\"card-inst\">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">D15</span></div></div></div>"}, {"code": "D16", "cat": "D", "pts": 3, "html": "<div class=\"card-bleed card-cat-D\" data-code=\"D16\"><div class=\"cat-band band-D\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z\"/></svg><span>شخبطة سريعة</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_36.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"pts-pill\">٣ نقط</span></div><div class=\"q q-lg\">فيل بيحاول يستخبى ورا عمود نور</div></div><div class=\"card-bottom\"><div class=\"card-inst\">ارسم من غير حروف ولا أرقام… ٤٥ ثانية!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">D16</span></div></div></div>"}, {"code": "P01", "cat": "P", "pts": 2, "html": "<div class=\"card-bleed card-cat-P\" data-code=\"P01\"><div class=\"cat-band band-P\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"/><path d=\"M15.5 8.5a5 5 0 0 1 0 7\"/><path d=\"M19 5a9.5 9.5 0 0 1 0 14\"/></svg><span>صوت وتمثال</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_37.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"mode-pill\">صوت بس</span><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-lg\">ماكينة الإسبريسو وهي بتعمل فوم اللبن</div></div><div class=\"card-bottom\"><div class=\"card-inst\">أصوات فقط بدون كلام!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">P01</span></div></div></div>"}, {"code": "P02", "cat": "P", "pts": 2, "html": "<div class=\"card-bleed card-cat-P\" data-code=\"P02\"><div class=\"cat-band band-P\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"/><path d=\"M15.5 8.5a5 5 0 0 1 0 7\"/><path d=\"M19 5a9.5 9.5 0 0 1 0 14\"/></svg><span>صوت وتمثال</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_38.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"mode-pill\">صوت بس</span><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-lg\">زحمة إشارة مرور في ساعة الذروة</div></div><div class=\"card-bottom\"><div class=\"card-inst\">أصوات فقط بدون كلام!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">P02</span></div></div></div>"}, {"code": "P03", "cat": "P", "pts": 2, "html": "<div class=\"card-bleed card-cat-P\" data-code=\"P03\"><div class=\"cat-band band-P\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"/><path d=\"M15.5 8.5a5 5 0 0 1 0 7\"/><path d=\"M19 5a9.5 9.5 0 0 1 0 14\"/></svg><span>صوت وتمثال</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_39.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"mode-pill\">صوت بس</span><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-lg\">ماتش كورة لحظة ضربة جزاء والجون اتصد</div></div><div class=\"card-bottom\"><div class=\"card-inst\">أصوات فقط بدون كلام!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">P03</span></div></div></div>"}, {"code": "P04", "cat": "P", "pts": 2, "html": "<div class=\"card-bleed card-cat-P\" data-code=\"P04\"><div class=\"cat-band band-P\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"/><path d=\"M15.5 8.5a5 5 0 0 1 0 7\"/><path d=\"M19 5a9.5 9.5 0 0 1 0 14\"/></svg><span>صوت وتمثال</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_40.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"mode-pill\">صوت بس</span><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-lg\">غسالة قديمة داخلة على دورة العصر</div></div><div class=\"card-bottom\"><div class=\"card-inst\">أصوات فقط بدون كلام!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">P04</span></div></div></div>"}, {"code": "P05", "cat": "P", "pts": 2, "html": "<div class=\"card-bleed card-cat-P\" data-code=\"P05\"><div class=\"cat-band band-P\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"/><path d=\"M15.5 8.5a5 5 0 0 1 0 7\"/><path d=\"M19 5a9.5 9.5 0 0 1 0 14\"/></svg><span>صوت وتمثال</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_41.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"mode-pill\">صوت بس</span><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-lg\">رعد ومطر شديد وباب بيقفل بالهوا</div></div><div class=\"card-bottom\"><div class=\"card-inst\">أصوات فقط بدون كلام!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">P05</span></div></div></div>"}, {"code": "P06", "cat": "P", "pts": 2, "html": "<div class=\"card-bleed card-cat-P\" data-code=\"P06\"><div class=\"cat-band band-P\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"/><path d=\"M15.5 8.5a5 5 0 0 1 0 7\"/><path d=\"M19 5a9.5 9.5 0 0 1 0 14\"/></svg><span>صوت وتمثال</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_42.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"mode-pill is-statue\">٣ تماثيل</span><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-sm\">واحد بيطلب أوردر ← بيشرب أول بُق ← بيغمّض عينه من الروقان</div></div><div class=\"card-bottom\"><div class=\"card-inst\">٣ وضعيات ثابتة بدون حركة ولا صوت!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">P06</span></div></div></div>"}, {"code": "P07", "cat": "P", "pts": 2, "html": "<div class=\"card-bleed card-cat-P\" data-code=\"P07\"><div class=\"cat-band band-P\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"/><path d=\"M15.5 8.5a5 5 0 0 1 0 7\"/><path d=\"M19 5a9.5 9.5 0 0 1 0 14\"/></svg><span>صوت وتمثال</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_43.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"mode-pill is-statue\">٣ تماثيل</span><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-md\">صياد بيرمي السنارة ← بتشد جامد ← طلّع جزمة قديمة</div></div><div class=\"card-bottom\"><div class=\"card-inst\">٣ وضعيات ثابتة بدون حركة ولا صوت!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">P07</span></div></div></div>"}, {"code": "P08", "cat": "P", "pts": 2, "html": "<div class=\"card-bleed card-cat-P\" data-code=\"P08\"><div class=\"cat-band band-P\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"/><path d=\"M15.5 8.5a5 5 0 0 1 0 7\"/><path d=\"M19 5a9.5 9.5 0 0 1 0 14\"/></svg><span>صوت وتمثال</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_44.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"mode-pill is-statue\">٣ تماثيل</span><span class=\"pts-pill\">٢ نقطة</span></div><div class=\"q q-sm\">داخل امتحان ومش مذاكر ← الورقة اتوزعت ← لقى سؤال واحد عارفه</div></div><div class=\"card-bottom\"><div class=\"card-inst\">٣ وضعيات ثابتة بدون حركة ولا صوت!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">P08</span></div></div></div>"}, {"code": "P09", "cat": "P", "pts": 3, "html": "<div class=\"card-bleed card-cat-P\" data-code=\"P09\"><div class=\"cat-band band-P\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"/><path d=\"M15.5 8.5a5 5 0 0 1 0 7\"/><path d=\"M19 5a9.5 9.5 0 0 1 0 14\"/></svg><span>صوت وتمثال</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_45.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"mode-pill is-statue\">٣ تماثيل</span><span class=\"pts-pill\">٣ نقط</span></div><div class=\"q q-sm\">طبّاخ بيقلب العيش في الهوا ← لزق في السقف ← نزل فوق دماغه</div></div><div class=\"card-bottom\"><div class=\"card-inst\">٣ وضعيات ثابتة بدون حركة ولا صوت!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">P09</span></div></div></div>"}, {"code": "P10", "cat": "P", "pts": 3, "html": "<div class=\"card-bleed card-cat-P\" data-code=\"P10\"><div class=\"cat-band band-P\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"/><path d=\"M15.5 8.5a5 5 0 0 1 0 7\"/><path d=\"M19 5a9.5 9.5 0 0 1 0 14\"/></svg><span>صوت وتمثال</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_46.jpg\" alt=\"\"></div><div class=\"pts-row\"><span class=\"mode-pill is-statue\">٣ تماثيل</span><span class=\"pts-pill\">٣ نقط</span></div><div class=\"q q-md\">بطل خارق بيلبس العباءة ← بيحاول يطير ← وقع على الكنبة</div></div><div class=\"card-bottom\"><div class=\"card-inst\">٣ وضعيات ثابتة بدون حركة ولا صوت!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">P10</span></div></div></div>"}, {"code": "W01", "cat": "W", "pts": 2, "html": "<div class=\"card-bleed card-cat-W\" data-code=\"W01\"><div class=\"cat-band band-W\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><line x1=\"6\" y1=\"6\" x2=\"18\" y2=\"18\"/></svg><span>من غير الكلمة!</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_47.jpg\" alt=\"\"></div><div class=\"w-target\">القهوة التركي</div><div class=\"w-ban-lbl\">ممنوع تقول الكلمات دي:</div><div class=\"w-ban-list\"><span class=\"w-ban\">كنكة</span><span class=\"w-ban\">بن</span><span class=\"w-ban\">فنجان</span></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div></div><div class=\"card-bottom\"><div class=\"card-inst\">اشرح الكلمة بدون أي كلمة من الممنوعات!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">W01</span></div></div></div>"}, {"code": "W02", "cat": "W", "pts": 2, "html": "<div class=\"card-bleed card-cat-W\" data-code=\"W02\"><div class=\"cat-band band-W\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><line x1=\"6\" y1=\"6\" x2=\"18\" y2=\"18\"/></svg><span>من غير الكلمة!</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_48.jpg\" alt=\"\"></div><div class=\"w-target\">بحر بلطيم</div><div class=\"w-ban-lbl\">ممنوع تقول الكلمات دي:</div><div class=\"w-ban-list\"><span class=\"w-ban\">كفر الشيخ</span><span class=\"w-ban\">مصيف</span><span class=\"w-ban\">شط</span></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div></div><div class=\"card-bottom\"><div class=\"card-inst\">اشرح الكلمة بدون أي كلمة من الممنوعات!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">W02</span></div></div></div>"}, {"code": "W03", "cat": "W", "pts": 2, "html": "<div class=\"card-bleed card-cat-W\" data-code=\"W03\"><div class=\"cat-band band-W\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><line x1=\"6\" y1=\"6\" x2=\"18\" y2=\"18\"/></svg><span>من غير الكلمة!</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_49.jpg\" alt=\"\"></div><div class=\"w-target\">الميكروباص</div><div class=\"w-ban-lbl\">ممنوع تقول الكلمات دي:</div><div class=\"w-ban-list\"><span class=\"w-ban\">أجرة</span><span class=\"w-ban\">سواق</span><span class=\"w-ban\">موقف</span></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div></div><div class=\"card-bottom\"><div class=\"card-inst\">اشرح الكلمة بدون أي كلمة من الممنوعات!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">W03</span></div></div></div>"}, {"code": "W04", "cat": "W", "pts": 2, "html": "<div class=\"card-bleed card-cat-W\" data-code=\"W04\"><div class=\"cat-band band-W\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><line x1=\"6\" y1=\"6\" x2=\"18\" y2=\"18\"/></svg><span>من غير الكلمة!</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_50.jpg\" alt=\"\"></div><div class=\"w-target\">البلايستيشن</div><div class=\"w-ban-lbl\">ممنوع تقول الكلمات دي:</div><div class=\"w-ban-list\"><span class=\"w-ban\">دراع</span><span class=\"w-ban\">كورة</span><span class=\"w-ban\">شاشة</span></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div></div><div class=\"card-bottom\"><div class=\"card-inst\">اشرح الكلمة بدون أي كلمة من الممنوعات!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">W04</span></div></div></div>"}, {"code": "W05", "cat": "W", "pts": 2, "html": "<div class=\"card-bleed card-cat-W\" data-code=\"W05\"><div class=\"cat-band band-W\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><line x1=\"6\" y1=\"6\" x2=\"18\" y2=\"18\"/></svg><span>من غير الكلمة!</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_51.jpg\" alt=\"\"></div><div class=\"w-target\">رمضان</div><div class=\"w-ban-lbl\">ممنوع تقول الكلمات دي:</div><div class=\"w-ban-list\"><span class=\"w-ban\">صيام</span><span class=\"w-ban\">فانوس</span><span class=\"w-ban\">مدفع</span></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div></div><div class=\"card-bottom\"><div class=\"card-inst\">اشرح الكلمة بدون أي كلمة من الممنوعات!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">W05</span></div></div></div>"}, {"code": "W06", "cat": "W", "pts": 2, "html": "<div class=\"card-bleed card-cat-W\" data-code=\"W06\"><div class=\"cat-band band-W\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><line x1=\"6\" y1=\"6\" x2=\"18\" y2=\"18\"/></svg><span>من غير الكلمة!</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_52.jpg\" alt=\"\"></div><div class=\"w-target\">الفول والطعمية</div><div class=\"w-ban-lbl\">ممنوع تقول الكلمات دي:</div><div class=\"w-ban-list\"><span class=\"w-ban\">فطار</span><span class=\"w-ban\">عيش</span><span class=\"w-ban\">عربية</span></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div></div><div class=\"card-bottom\"><div class=\"card-inst\">اشرح الكلمة بدون أي كلمة من الممنوعات!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">W06</span></div></div></div>"}, {"code": "W07", "cat": "W", "pts": 2, "html": "<div class=\"card-bleed card-cat-W\" data-code=\"W07\"><div class=\"cat-band band-W\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><line x1=\"6\" y1=\"6\" x2=\"18\" y2=\"18\"/></svg><span>من غير الكلمة!</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_53.jpg\" alt=\"\"></div><div class=\"w-target\">الامتحان</div><div class=\"w-ban-lbl\">ممنوع تقول الكلمات دي:</div><div class=\"w-ban-list\"><span class=\"w-ban\">لجنة</span><span class=\"w-ban\">مذاكرة</span><span class=\"w-ban\">درجات</span></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div></div><div class=\"card-bottom\"><div class=\"card-inst\">اشرح الكلمة بدون أي كلمة من الممنوعات!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">W07</span></div></div></div>"}, {"code": "W08", "cat": "W", "pts": 2, "html": "<div class=\"card-bleed card-cat-W\" data-code=\"W08\"><div class=\"cat-band band-W\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><line x1=\"6\" y1=\"6\" x2=\"18\" y2=\"18\"/></svg><span>من غير الكلمة!</span></div><div class=\"card-body\"><div class=\"comic-frame\"><img src=\"assets/asset_54.jpg\" alt=\"\"></div><div class=\"w-target\">السهرة</div><div class=\"w-ban-lbl\">ممنوع تقول الكلمات دي:</div><div class=\"w-ban-list\"><span class=\"w-ban\">بالليل</span><span class=\"w-ban\">صحاب</span><span class=\"w-ban\">كافيه</span></div><div class=\"pts-row\"><span class=\"pts-pill\">٢ نقطة</span></div></div><div class=\"card-bottom\"><div class=\"card-inst\">اشرح الكلمة بدون أي كلمة من الممنوعات!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">W08</span></div></div></div>"}, {"code": "X01", "cat": "X", "pts": 0, "html": "<div class=\"card-bleed is-dark is-action\" data-code=\"X01\"><div class=\"action-frame\"><div class=\"action-badge\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"13 2 3 14 12 14 11 22 21 10 12 10 13 2\"/></svg><span>كارت عكننة</span></div><div class=\"action-title\">إيد واحدة!</div><div class=\"comic-frame is-x\"><img src=\"assets/asset_55.jpg\" alt=\"\"></div><div class=\"q panel-text\">الممثل أو الرسام يستخدم إيد واحدة بس طول الجولة (أو الإيد الشمال لو بيكتب باليمين!).</div><div class=\"action-bottom\"><div class=\"action-note\">العبه قبل بداية جولة الخصم • مرة واحدة</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">X01</span></div></div></div></div>"}, {"code": "X02", "cat": "X", "pts": 0, "html": "<div class=\"card-bleed is-dark is-action\" data-code=\"X02\"><div class=\"action-frame\"><div class=\"action-badge\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"13 2 3 14 12 14 11 22 21 10 12 10 13 2\"/></svg><span>كارت عكننة</span></div><div class=\"action-title\">سرقة النقطة!</div><div class=\"comic-frame is-x\"><img src=\"assets/asset_56.jpg\" alt=\"\"></div><div class=\"q panel-text\">لو الفريق فشل يخمن في ٤٥ ثانية، فريقكم ليه تخمين واحد فوري يسرق بيه نقط الكارت!</div><div class=\"action-bottom\"><div class=\"action-note\">العبه قبل بداية جولة الخصم • مرة واحدة</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">X02</span></div></div></div></div>"}, {"code": "X03", "cat": "X", "pts": 0, "html": "<div class=\"card-bleed is-dark is-action\" data-code=\"X03\"><div class=\"action-frame\"><div class=\"action-badge\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"13 2 3 14 12 14 11 22 21 10 12 10 13 2\"/></svg><span>كارت عكننة</span></div><div class=\"action-title\">نص الوقت!</div><div class=\"comic-frame is-x\"><img src=\"assets/asset_57.jpg\" alt=\"\"></div><div class=\"q panel-text\">الجولة دي في ٢٥ ثانية بس… بس لو الفريق خمن صح ياخد ضعف النقط!</div><div class=\"action-bottom\"><div class=\"action-note\">العبه قبل بداية جولة الخصم • مرة واحدة</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">X03</span></div></div></div></div>"}, {"code": "X04", "cat": "X", "pts": 0, "html": "<div class=\"card-bleed is-dark is-action\" data-code=\"X04\"><div class=\"action-frame\"><div class=\"action-badge\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"13 2 3 14 12 14 11 22 21 10 12 10 13 2\"/></svg><span>كارت عكننة</span></div><div class=\"action-title\">اتنين في واحد!</div><div class=\"comic-frame is-x\"><img src=\"assets/asset_58.jpg\" alt=\"\"></div><div class=\"q panel-text\">اتنين من الفريق يمثلوا المشهد سوا أو يمسكوا نفس القلم ويرسموا مع بعض!</div><div class=\"action-bottom\"><div class=\"action-note\">العبه قبل بداية جولة الخصم • مرة واحدة</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">X04</span></div></div></div></div>"}, {"code": "B00", "cat": "B", "pts": 0, "html": "<div class=\"card-bleed card-cat-B\" data-code=\"B00\"><div class=\"cat-band band-B\"><svg viewBox=\"0 0 24 24\" class=\"cat-ico\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 11l3 3L22 4\"/><path d=\"M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11\"/></svg><span>السكور وتحديكم</span></div><div class=\"card-body\"><div class=\"score-grid\"><div class=\"score-box\"><b>فريق (١)</b></div><div class=\"score-box\"><b>فريق (٢)</b></div></div><div class=\"blank-lbl\">أو اكتب تحدي جديد بقلم رصاص:</div><div class=\"blank-lines\"><div class=\"blank-line\"></div><div class=\"blank-line\"></div><div class=\"blank-line\"></div></div></div><div class=\"card-bottom\"><div class=\"card-inst\">أول فريق يوصل لـ ٢٠ نقطة يكسب السهرة!</div><div class=\"card-footer\"><span class=\"brand-mark\">عماد أفندي</span><span class=\"code-mark\">B00</span></div></div></div>"}];
+document.querySelectorAll('.flt-btn').forEach(b => {
+  b.addEventListener('click', () => {
+    document.querySelectorAll('.flt-btn').forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    const cat = b.dataset.cat;
+    document.querySelectorAll('.flip-slot').forEach(s => {
+      s.classList.toggle('hidden', cat !== 'ALL' && s.dataset.cat !== cat);
+    });
+  });
+});
+
+let activePool = 'ALL';
+let timerTotal = 45;
+let timerLeft = 45;
+let timerId = null;
+const scores = { 1: 0, 2: 0 };
+
+document.querySelectorAll('.pool-btn').forEach(b => {
+  b.addEventListener('click', () => {
+    document.querySelectorAll('.pool-btn').forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    activePool = b.dataset.p;
+    drawRandom();
+  });
+});
+
+function chime(freq, dur) {
+  try {
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const osc = ctx.createOscillator();
+    const g = ctx.createGain();
+    osc.frequency.value = freq;
+    g.gain.value = 0.08;
+    osc.connect(g); g.connect(ctx.destination);
+    osc.start(); osc.stop(ctx.currentTime + dur);
+  } catch (e) {}
+}
+
+function renderTimer() {
+  const numEl = document.getElementById('timerNum');
+  const barEl = document.getElementById('timerBar');
+  numEl.textContent = timerLeft;
+  numEl.classList.toggle('urgent', timerLeft <= 5);
+  barEl.style.width = ((timerLeft / timerTotal) * 100) + '%';
+}
+
+function stopTimer() {
+  if (timerId) { clearInterval(timerId); timerId = null; }
+  document.getElementById('timerToggleBtn').textContent = 'ابدأ';
+}
+
+function toggleTimer() {
+  if (timerId) { stopTimer(); return; }
+  if (timerLeft <= 0) timerLeft = timerTotal;
+  document.getElementById('timerToggleBtn').textContent = 'إيقاف مؤقت';
+  timerId = setInterval(() => {
+    timerLeft = Math.max(0, timerLeft - 1);
+    renderTimer();
+    if (timerLeft === 5) chime(580, 0.18);
+    if (timerLeft === 0) {
+      stopTimer();
+      chime(330, 0.45);
+    }
+  }, 1000);
+}
+
+function resetTimer(sec) {
+  stopTimer();
+  timerTotal = sec;
+  timerLeft = sec;
+  renderTimer();
+}
+
+function togglePeek() {
+  const w = document.getElementById('peekWrap');
+  const isHidden = w.classList.toggle('hidden-card');
+  document.getElementById('peekBtn').textContent = isHidden ? 'إظهار الكارت' : 'إخفاء الكارت';
+}
+
+function drawRandom() {
+  const allowed = activePool === 'ALL' ? ['A','D','P','W','X'] : [activePool];
+  const pool = DECK.filter(c => allowed.includes(c.cat));
+  const pick = pool[Math.floor(Math.random() * pool.length)];
+  document.getElementById('randCardSlot').innerHTML = pick.html;
+  document.getElementById('peekWrap').classList.remove('hidden-card');
+  document.getElementById('peekBtn').textContent = 'إخفاء الكارت';
+  resetTimer(pick.code === 'X03' ? 25 : 45);
+}
+
+function addScore(team, pts) {
+  scores[team] += pts;
+  document.getElementById('score' + team).textContent = scores[team];
+}
+
+function resetScores() {
+  scores[1] = 0; scores[2] = 0;
+  document.getElementById('score1').textContent = '0';
+  document.getElementById('score2').textContent = '0';
+}
+
+function closePlay() {
+  stopTimer();
+  document.getElementById('playModal').classList.remove('open');
+}
+
+document.getElementById('drawBtn').addEventListener('click', () => {
+  drawRandom();
+  document.getElementById('playModal').classList.add('open');
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closePlay();
+});
+</script>
+</body></html>
