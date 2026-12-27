@@ -940,7 +940,7 @@ html, body {
 }
 .wrap { max-width: 1220px; margin: 0 auto; padding: 26px 18px 64px; }
 .hero {
-  display: grid; grid-template-columns: 1fr 1.15fr; gap: 28px; align-items: center;
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 28px; align-items: center;
   padding: 28px; border: 1.5px solid rgba(224,188,94,0.52); border-radius: 22px;
   background: radial-gradient(circle at top left, rgba(224,106,62,0.14), transparent 45%),
               radial-gradient(circle at bottom right, rgba(45,110,158,0.18), transparent 50%),
@@ -984,22 +984,27 @@ html, body {
   align-items: center;
   justify-content: center;
   min-height: 360px;
+  max-width: 100%;
   overflow: visible;
 }
 .drawer-scaler {
-  transform: scale(var(--bx-scale));
-  transform-origin: center center;
+  width: calc(136mm * var(--bx-scale));
+  height: calc(96mm * var(--bx-scale));
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 .drawer-box-3d {
   position: relative;
   width: 136mm;
   height: 96mm;
+  flex-shrink: 0;
   transform-style: preserve-3d;
-  transform: rotateY(-18deg) rotateX(10deg);
+  transform: scale(var(--bx-scale)) rotateY(-18deg) rotateX(10deg);
   transition: transform 0.65s ease;
 }
 .drawer-box-3d.is-open {
-  transform: rotateY(-24deg) rotateX(13deg) translateX(-16mm);
+  transform: scale(var(--bx-scale)) rotateY(-24deg) rotateX(13deg) translateX(-16mm);
 }
 .dr-face {
   position: absolute;
@@ -1178,14 +1183,15 @@ html, body {
 }
 
 @media (max-width: 960px) {
-  .hero { grid-template-columns: 1fr; }
+  .hero { grid-template-columns: minmax(0, 1fr); }
   .stage-3d { --bx-scale: 0.72; min-height: 300px; }
 }
 @media (max-width: 600px) {
   .wrap { padding: 14px 12px 48px; }
-  .hero { padding: 18px 14px; gap: 16px; }
+  .hero { padding: 18px 14px; gap: 16px; overflow: hidden; }
   .hero h1 { font-size: 46px; }
-  .stage-3d { --bx-scale: 0.56; min-height: 235px; }
+  .stage-3d { --bx-scale: 0.52; min-height: 215px; width: 100%; overflow: hidden; }
+  .drawer-caption { text-align: center; }
   .play-grid { grid-template-columns: 1fr; justify-items: center; }
   .side-panel { width: 100%; }
   #sketchCanvas { height: 185px; }
